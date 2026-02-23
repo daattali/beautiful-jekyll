@@ -133,7 +133,7 @@ R programmer focused on **clinical reporting** and **Teal dashboards** for pharm
 ::: band
 ## About
 
-I’m a sole‑person consultancy focused on **validated clinical analytics**. I work directly with teams to design, build, and maintain R‑based reporting and Teal dashboards that meet regulatory and quality expectations.
+I’m a one-stop-shop consultancy focused on **validated clinical analytics**. I work directly with teams to design, build, and maintain R‑based reporting and Teal dashboards that meet regulatory and quality expectations.
 :::
 
 ::: {.band .band-alt}
@@ -141,10 +141,12 @@ I’m a sole‑person consultancy focused on **validated clinical analytics**. I
 
 If you have a project in mind, send a brief note with your goals, timeline, and constraints. I’ll follow up to discuss how I can help.
 
-[dror.berel\@gmail.com](mailto:dror.berel@gmail.com){.hero-link}
+[dror.berel\@gmail.com](mailto:dror.berel@gmail.com){.hero-link}  
+
+[![LinkedIn](https://cdn-icons-png.flaticon.com/32/174/174857.png) Dror Berel](https://www.linkedin.com/in/dror-berel)
 :::
 
 ------------------------------------------------------------------------
 
-<small>© 2026 Dror Berel CORP</small>
+<small>© 2026 Dror Berel CORP · 
 :::::::::::::::
