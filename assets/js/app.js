@@ -13,20 +13,20 @@
   const progress = document.querySelector('.scroll-progress');
   const cursor = document.querySelector('.cursor-glow');
 
-  const storedTheme = localStorage.getItem('hs-theme');
-  const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-  html.dataset.theme = storedTheme || (prefersLight ? 'light' : 'dark');
-
-  function updateThemeButton() {
-    if (themeButton) themeButton.textContent = html.dataset.theme === 'light' ? '☾' : '☼';
+  const scheme = window.matchMedia('(prefers-color-scheme: light)');
+  let theme = 'system';
+  try { const saved = localStorage.getItem('hs-theme'); if (saved === 'light' || saved === 'dark') theme = saved; } catch (_) {}
+  function applyTheme() {
+    html.dataset.theme = theme === 'system' ? (scheme.matches ? 'light' : 'dark') : theme;
+    if (themeButton) themeButton.value = theme;
   }
-  updateThemeButton();
-
-  themeButton?.addEventListener('click', () => {
-    html.dataset.theme = html.dataset.theme === 'light' ? 'dark' : 'light';
-    localStorage.setItem('hs-theme', html.dataset.theme);
-    updateThemeButton();
+  applyTheme();
+  themeButton?.addEventListener('change', () => {
+    theme = themeButton.value;
+    try { localStorage.setItem('hs-theme', theme); } catch (_) {}
+    applyTheme();
   });
+  scheme.addEventListener?.('change', () => { if (theme === 'system') applyTheme(); });
 
   const onScroll = () => {
     nav?.classList.toggle('scrolled', window.scrollY > 18);
@@ -35,7 +35,8 @@
       progress.style.width = `${max ? (window.scrollY / max) * 100 : 0}%`;
     }
   };
-  window.addEventListener('scroll', onScroll, { passive: true });
+  let scrollPending = false;
+  window.addEventListener('scroll', () => { if (!scrollPending) { scrollPending = true; requestAnimationFrame(() => { onScroll(); scrollPending = false; }); } }, { passive: true });
   onScroll();
 
   menuButton?.addEventListener('click', () => {
@@ -160,7 +161,7 @@
       clearTimeout(timer);
       clearTimeout(progressTimer);
       animateProgress();
-      timer = setTimeout(() => showSlide(current + 1, false), interval);
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !document.hidden) timer = setTimeout(() => showSlide(current + 1), interval);
     };
 
     prev?.addEventListener('click', () => showSlide(current - 1));
@@ -173,6 +174,7 @@
       if (progressBar) progressBar.style.width = getComputedStyle(progressBar).width;
     });
     slider.addEventListener('mouseleave', () => startTimer());
+    document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else startTimer(); });
 
     slider.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
     slider.addEventListener('touchend', e => {
@@ -197,7 +199,7 @@
     lightbox?.setAttribute('aria-hidden', 'true');
     body.style.overflow = '';
   };
-  ddocument.querySelectorAll('[data-lightbox]').forEach(button => {
+  document.querySelectorAll('[data-lightbox]').forEach(button => {
   button.addEventListener('click', () => {
     if (!lightbox || !lightboxImage) return;
 

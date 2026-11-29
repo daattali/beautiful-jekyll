@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>try{var t=localStorage.getItem('hs-theme');document.documentElement.dataset.theme=t==='light'||t==='dark'?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#070b14" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f8fc" media="(prefers-color-scheme: light)">
@@ -16,8 +17,6 @@
   {% if page.custom_css %}<style>{{ page.custom_css }}</style>{% endif %}
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"></div>
 
   {% include site-nav.html %}

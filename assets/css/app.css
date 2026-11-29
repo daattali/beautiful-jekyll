@@ -177,3 +177,10 @@ html.js .reveal {
     visibility: visible !important;
     transform: none !important;
 }
+/* Performance and theme controls */
+.theme-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#themeButton{min-width:76px;font-size:12px;cursor:pointer}
+.site-nav.scrolled,.floating-chip,.mini-gallery span,.gallery-item figcaption{backdrop-filter:none}
+.orbit,.gradient-text,.floating-chip,.scroll-cue i{animation:none}
+@media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}.moment-image-button img,.moment-slide{transition:none}}
+@media (max-width:767px){.marquee-track{animation:none}.hero-visual{perspective:none}.hero-card,.project-feature{transform:none!important}.moments-stage{box-shadow:none}}
