@@ -98,6 +98,14 @@ description: Software engineer, builder, automation maker and curious explorer.
     </div>
 
     <div class="project-grid">
+      <article class="project-card reveal" data-category="cpp education learning">
+        <div class="project-label"><span>NEW</span><span>LIVE · EDUCATION</span></div>
+        <div class="project-card-icon">⌘</div>
+        <h3>C++ Engineer Roadmap</h3>
+        <p>An interactive C++ learning platform with experience-based lessons, coding practice, interview preparation, and progress tracking.</p>
+        <div class="tag-row"><span>C++</span><span>Learning</span><span>Interview Prep</span></div>
+        <a class="text-link" href="https://harish-cpp-roadmap.harishsarmav.chatgpt.site" target="_blank" rel="noopener noreferrer">Explore live roadmap <span>↗</span></a>
+      </article>
       <article class="project-card reveal" data-category="web automation">
         <div class="project-label"><span>02</span><span>PERSONAL</span></div>
         <div class="project-card-icon">✦</div>
@@ -308,3 +316,18 @@ description: Software engineer, builder, automation maker and curious explorer.
     <a class="button button-primary" href="https://github.com/harishsarmav/AI_Code_Review" target="_blank" rel="noopener">Open repository ↗</a>
   </div>
 </div>
+
+<style>
+  #portfolio-theme-control{position:fixed;right:18px;bottom:18px;z-index:9999;border:1px solid #83959b;border-radius:999px;background:#14252d;color:#fff;padding:10px 13px;font:600 13px system-ui;box-shadow:0 6px 25px #0003;cursor:pointer}
+  html[data-portfolio-theme="dark"]{color-scheme:dark;filter:invert(1) hue-rotate(180deg)}
+  html[data-portfolio-theme="dark"] img,html[data-portfolio-theme="dark"] video,html[data-portfolio-theme="dark"] picture{filter:invert(1) hue-rotate(180deg)}
+  @media(prefers-color-scheme:dark){html[data-portfolio-theme="system"]{color-scheme:dark;filter:invert(1) hue-rotate(180deg)}html[data-portfolio-theme="system"] img,html[data-portfolio-theme="system"] video{filter:invert(1) hue-rotate(180deg)}}
+</style>
+<script>
+(function(){
+ const modes=['system','light','dark'];
+ function apply(mode){document.documentElement.dataset.portfolioTheme=mode;try{localStorage.setItem('portfolio-theme',mode)}catch(e){};if(btn)btn.textContent='◐ Theme: '+mode[0].toUpperCase()+mode.slice(1)}
+ let btn;
+ document.addEventListener('DOMContentLoaded',function(){btn=document.createElement('button');btn.id='portfolio-theme-control';btn.type='button';btn.setAttribute('aria-label','Change color theme');document.body.appendChild(btn);btn.addEventListener('click',()=>{const current=document.documentElement.dataset.portfolioTheme;apply(modes[(modes.indexOf(current)+1)%modes.length])});let saved='system';try{saved=localStorage.getItem('portfolio-theme')||'system'}catch(e){}apply(modes.includes(saved)?saved:'system')});
+})();
+</script>
