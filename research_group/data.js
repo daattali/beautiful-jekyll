@@ -13,7 +13,7 @@ const SITE = {
   title:   "Welcome to the PRISM group",
   eyebrow: "",
   lede:    "",
-  tagline: "We work on machine learning and computer vision research, with a goal to improve the perception, reasoning, and synthesis capabilities of multi-modal generative systems with a goal to make them efficient, interpretable, and robust.",
+  tagline: "Our research sits at the intersection of machine learning and computer vision. We focus on enhancing the perception, reasoning, and synthesis capabilities of multimodal generative systems while ensuring they remain efficient, interpretable, and robust.",
 };
 
 const PI = {
