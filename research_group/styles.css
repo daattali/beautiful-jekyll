@@ -97,6 +97,11 @@ strong { font-weight: 600; }
   background-repeat: no-repeat; background-position: 0 94%; background-size: 100% 2px;
 }
 .hero__lede { margin: 24px 0 0; font-size: 19px; color: var(--ink-2); }
+.hero__lede .prism-initial { font-size: calc(1em + 2px); }
+.hero__lede .prism-initial--p { color: #5b8cff; }
+.hero__lede .prism-initial--r { color: #5fd9a4; }
+.hero__lede .prism-initial--i { color: #ffd166; }
+.hero__lede .prism-initial--s { color: #ff7a59; }
 .hero__cta { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
 .hero__image { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow); }
 

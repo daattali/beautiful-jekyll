@@ -13,7 +13,7 @@ const SITE = {
   title:   "Welcome to the PRISM group",
   eyebrow: "",
   lede:    "",
-  tagline: "Our research sits at the intersection of machine learning and computer vision. We focus on advancing <strong>p</strong>erception, <strong>r</strong>easoning, <strong>i</strong>nterpretability, and <strong>s</strong>ynthesis in multimodal generative systems while ensuring they remain efficient and robust.",
+  tagline: "Our research sits at the intersection of machine learning and computer vision. We focus on advancing <strong class=\"prism-initial prism-initial--p\">p</strong>erception, <strong class=\"prism-initial prism-initial--r\">r</strong>easoning, <strong class=\"prism-initial prism-initial--i\">i</strong>nterpretability, and <strong class=\"prism-initial prism-initial--s\">s</strong>ynthesis in multimodal generative systems while ensuring they remain efficient and robust.",
 };
 
 const PI = {
