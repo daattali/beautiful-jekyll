@@ -49,8 +49,7 @@ strong { font-weight: 600; }
 .nav__brand { display: flex; align-items: center; gap: 11px; color: var(--ink); font-weight: 600; }
 .nav__brand:hover { text-decoration: none; }
 .nav__mark {
-  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
-  background: var(--scarlet); color: #fff; font-family: var(--serif); font-size: 19px; line-height: 1;
+  display: block; width: 30px; height: 30px; border-radius: 8px; object-fit: cover;
 }
 .nav__name { font-size: 16px; letter-spacing: -.01em; }
 .nav__links { display: flex; gap: 28px; }
@@ -239,8 +238,6 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 .footer__brand { display: flex; align-items: center; gap: 12px; }
 .footer__brand strong { display: block; font-size: 15px; }
 .footer__brand span { font-size: 13px; color: var(--ink-3); }
-.footer__links { display: flex; gap: 20px; }
-.footer__links a { font-size: 14px; color: var(--ink-2); }
 .footer__fine { max-width: var(--maxw); margin: 0 auto; padding: 0 24px 32px; font-size: 13px; color: var(--ink-3); }
 
 /* ── Back to top ──────────────────────────── */
