@@ -15,6 +15,7 @@ navbar-links:
   Datasets: "/datasets"
   Invited Talks: "/invited_talks"
   Publications: "/pubs"
+  Research Group: "/research_group/"
 # --- Logo --- #
 
 # Image to show in the navigation bar - works best with a square image
