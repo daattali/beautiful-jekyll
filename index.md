@@ -10,7 +10,7 @@ I am a Moorman-Simon Interdisciplinary Career Development Assistant Professor at
 <br> <br> 
 
 ## My Research Group: PRISM
-Check out my research group: [PRISM](https://deeptigp.github.io/research_group/), where we work on Perception, Reasoning, Interpretability, and Synthesis for Multi-modal Intelligence.
+Check out my research group: [PRISM](https://deeptigp.github.io/prism/), where we work on Perception, Reasoning, Interpretability, and Synthesis for Multi-modal Intelligence.
 
 ## News
 - [Oct'26] Invited talk at <a href="https://www.microsoft.com/en-us/research/event/microsoft-research-new-england-generative-modeling-sampling-seminar/">Microsoft Research New England Generative Modeling & Sampling Seminar</a> on Improving the Efficiency and Robustness of Generative Models.
