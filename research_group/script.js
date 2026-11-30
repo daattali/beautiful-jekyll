@@ -30,18 +30,14 @@ const tint = (name) => {
 
 /* ── Hero + brand text ────────────────────── */
 function renderHero() {
-  // Lab name is intentionally blank for now — fall back to the PI's name.
   const brand = SITE.name || PI.name;
 
-  $("#heroEyebrow").textContent = SITE.eyebrow;
+  const eyebrow = $("#heroEyebrow");
+  eyebrow.textContent = SITE.eyebrow;
+  eyebrow.style.display = SITE.eyebrow ? "" : "none";
   const lede = $("#heroLede");
-  if (SITE.name) {
-    $("#heroTitle").textContent = SITE.name;
-    lede.innerHTML = SITE.tagline || SITE.lede;
-  } else {
-    $("#heroTitle").innerHTML = SITE.lede;     // neutral headline, no invented lab name
-    lede.innerHTML = SITE.tagline || "";
-  }
+  $("#heroTitle").textContent = SITE.title || SITE.name || SITE.lede;
+  lede.innerHTML = SITE.tagline || (SITE.title ? "" : SITE.lede);
   lede.style.display = lede.innerHTML ? "" : "none";
 
   // Brand in nav, footer, and the document title.
@@ -108,7 +104,7 @@ function personCard(p) {
   return c;
 }
 function renderPeople() {
-  ["phd", "ms", "ugrad"].forEach(group =>
+  ["phd", "ms", "ugrad", "graduates"].forEach(group =>
     (PEOPLE[group] || []).forEach(p => $("#" + group).appendChild(personCard(p))));
 }
 

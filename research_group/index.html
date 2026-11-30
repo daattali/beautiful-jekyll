@@ -42,28 +42,14 @@
 
 <main id="top">
 
-<!-- ── Hero + PI ────────────────────────────── -->
+<!-- ── Hero ─────────────────────────────────── -->
 <section class="hero">
   <div class="hero__text">
     <p class="hero__eyebrow" id="heroEyebrow"></p>
     <h1 class="hero__title" id="heroTitle"></h1>
     <p class="hero__lede" id="heroLede"></p>
-    <div class="hero__cta">
-      <a class="btn btn--solid" href="#people">Meet the group</a>
-      <a class="btn btn--line" href="#research">Research</a>
-    </div>
   </div>
-
-  <aside class="pi" id="about">
-    <div class="pi__photo" id="piPhoto"></div>
-    <div class="pi__info">
-      <p class="pi__label">Principal Investigator</p>
-      <h2 class="pi__name">Deepti Ghadiyaram</h2>
-      <p class="pi__role">Assistant Professor of Computer Science</p>
-      <p class="pi__affil">Boston University</p>
-      <div class="pi__links" id="piLinks"></div>
-    </div>
-  </aside>
+  <img class="hero__image" src="img/prism-primary-mark.png" alt="PRISM: Perception, Reasoning, Interpretability and Synthesis for Multi-Modal Intelligence" />
 </section>
 
 <!-- ── People ───────────────────────────────── -->
@@ -74,16 +60,33 @@
   </div>
 
   <div class="people-block">
+    <h3 class="people-block__title">Principal Investigator</h3>
+    <div class="pgrid pgrid--lg">
+      <article class="pcard" id="about">
+        <div class="pavatar" id="piPhoto" role="img" aria-label="Deepti Ghadiyaram"></div>
+        <div class="pcard__name">Deepti Ghadiyaram</div>
+        <div class="pcard__meta">Assistant Professor of Computer Science</div>
+        <div class="pcard__note">Boston University</div>
+        <div class="pcard__links" id="piLinks"></div>
+      </article>
+    </div>
+  </div>
+
+  <div class="people-block">
     <h3 class="people-block__title">PhD Students</h3>
     <div class="pgrid pgrid--lg" id="phd"></div>
   </div>
   <div class="people-block">
-    <h3 class="people-block__title">Master&rsquo;s Students &amp; Researchers</h3>
+    <h3 class="people-block__title">Master&rsquo;s and Undergraduate Researchers</h3>
     <div class="pgrid" id="ms"></div>
   </div>
   <div class="people-block">
-    <h3 class="people-block__title">Undergraduate &amp; High-School Researchers</h3>
+    <h3 class="people-block__title">High-School Researchers</h3>
     <div class="pgrid" id="ugrad"></div>
+  </div>
+  <div class="people-block">
+    <h3 class="people-block__title">Graduated Students</h3>
+    <div class="pgrid" id="graduates"></div>
   </div>
 </section>
 

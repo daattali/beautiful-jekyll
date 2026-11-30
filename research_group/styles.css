@@ -98,37 +98,7 @@ strong { font-weight: 600; }
 }
 .hero__lede { margin: 24px 0 0; font-size: 19px; color: var(--ink-2); }
 .hero__cta { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
-
-/* PI card */
-.pi {
-  position: relative; overflow: hidden;
-  background: var(--card); border: 1px solid var(--line); border-radius: 18px;
-  padding: 0 30px 30px; text-align: center; box-shadow: var(--shadow);
-}
-.pi::before {
-  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 104px;
-  background: linear-gradient(135deg, var(--scarlet-soft), #f3eef0 60%, var(--paper-2));
-}
-.pi__photo {
-  position: relative; width: 150px; height: 150px; border-radius: 50%; margin: 44px auto 18px;
-  background: var(--scarlet-soft); display: grid; place-items: center;
-  font-family: var(--serif); font-size: 52px; color: var(--scarlet-d);
-  background-size: cover; background-position: center top;
-  box-shadow: 0 0 0 5px #fff, 0 10px 26px rgba(28,25,23,.16);
-}
-.pi__label {
-  position: relative; font-size: 11px; font-weight: 600; letter-spacing: .14em;
-  text-transform: uppercase; color: var(--scarlet); margin: 0 0 6px;
-}
-.pi__name { font-family: var(--serif); font-size: 27px; font-weight: 600; margin: 0; letter-spacing: -.015em; }
-.pi__role { color: var(--ink-2); font-size: 14.5px; font-weight: 500; margin: 8px 0 2px; }
-.pi__affil { color: var(--ink-3); font-size: 13.5px; margin: 0 0 16px; }
-.pi__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.pi__links a {
-  font-size: 13px; font-weight: 500; color: var(--ink-2);
-  padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px;
-}
-.pi__links a:hover { color: #fff; background: var(--scarlet); border-color: var(--scarlet); text-decoration: none; }
+.hero__image { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow); }
 
 /* ── Buttons ──────────────────────────────── */
 .btn {
