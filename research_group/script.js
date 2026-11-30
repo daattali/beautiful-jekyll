@@ -66,6 +66,7 @@ function renderPI() {
 function personCard(p) {
   const c = el("article", "pcard reveal");
   const links = Object.entries(p.links || {});
+  const meta = [p.role, p.years].filter(Boolean).join(" · ");
 
   // Avatar links to the person's first page, if they have one.
   const av = el(links.length ? "a" : "div", "pavatar");
@@ -80,7 +81,7 @@ function personCard(p) {
   c.appendChild(av);
   c.insertAdjacentHTML("beforeend",
     `<div class="pcard__name">${p.name}</div>
-     <div class="pcard__meta">${p.role}${p.years ? " · " + p.years : ""}</div>
+     ${meta ? `<div class="pcard__meta">${meta}</div>` : ""}
      ${p.note ? `<div class="pcard__note">${p.note}</div>` : ""}
      ${p.coadvisor ? `<div class="pcard__co">Co-advised with ${p.coadvisor}</div>` : ""}`);
   if (links.length) {

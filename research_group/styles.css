@@ -100,6 +100,11 @@ strong { font-weight: 600; }
 .hero__cta { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
 .hero__image { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow); }
 
+/* ── News ─────────────────────────────────── */
+.news-list { max-width: 860px; margin: 0 auto; }
+.news-item { margin: 0; padding: 16px 0; border-bottom: 1px solid var(--line-2); font-size: 15.5px; }
+.news-item:last-child { border-bottom: 0; }
+
 /* ── Buttons ──────────────────────────────── */
 .btn {
   display: inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 600;
