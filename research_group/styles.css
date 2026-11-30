@@ -139,17 +139,6 @@ a.pavatar:hover { text-decoration: none; }
 .pcard__links { margin-top: 9px; display: flex; gap: 12px; justify-content: center; }
 .pcard__links a { font-size: 13px; font-weight: 500; }
 
-/* ── Research (compact cards) ─────────────── */
-.rgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.rcard {
-  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 24px; border-top: 3px solid var(--scarlet); transition: transform .16s ease, box-shadow .2s ease;
-}
-.rcard:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
-.rcard__n { font-family: var(--serif); font-size: 14px; color: var(--scarlet); font-weight: 600; }
-.rcard h3 { font-family: var(--serif); font-weight: 600; font-size: 19px; line-height: 1.2; margin: 6px 0 8px; letter-spacing: -.01em; }
-.rcard p { margin: 0; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
-
 /* ── Publications (visual card grid) ──────── */
 .pubgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .pubcard {
@@ -231,20 +220,6 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 }
 .pubcard__links a:hover { background: var(--scarlet); color: #fff; border-color: var(--scarlet); text-decoration: none; }
 
-/* ── News ─────────────────────────────────── */
-.news { list-style: none; margin: 0 auto; padding: 0 24px; max-width: var(--maxw); }   /* aligned with the section heading */
-.news li { display: grid; grid-template-columns: 92px 1fr; gap: 22px; padding: 16px 0; max-width: 820px; border-bottom: 1px solid var(--line-2); }
-.news li:last-child { border-bottom: 0; }
-.news__date { font-size: 13.5px; font-weight: 600; color: var(--ink-3); }
-.news__text { font-size: 15.5px; color: var(--ink); }
-
-/* ── Join ─────────────────────────────────── */
-.section--join { text-align: center; }
-.join { max-width: 640px; margin: 0 auto; }
-.join__title { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 4vw, 40px); margin: 6px 0 0; letter-spacing: -.015em; }
-.join__text { color: var(--ink-2); font-size: 16.5px; margin: 16px 0 26px; }
-.join__cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-
 /* ── Footer ───────────────────────────────── */
 .footer { border-top: 1px solid var(--line); background: var(--paper-2); }
 .footer__inner {
@@ -275,9 +250,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 36px; text-align: center; }
   .hero__cta { justify-content: center; }
-  .pi { max-width: 360px; margin: 0 auto; }
   .pgrid { grid-template-columns: repeat(3, 1fr); }
-  .rgrid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
@@ -292,9 +265,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
   .nav__burger { display: block; }
   .pgrid, .pgrid--lg { grid-template-columns: repeat(2, 1fr); gap: 32px 16px; }
   .pgrid .pavatar, .pgrid--lg .pavatar { width: 92px; height: 92px; font-size: 30px; }
-  .rgrid { grid-template-columns: 1fr; }
   .pubgrid { grid-template-columns: 1fr; }
-  .news li { grid-template-columns: 72px 1fr; gap: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }

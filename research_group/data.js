@@ -46,15 +46,6 @@ const PI = {
   ],
 };
 
-/* Research directions — one short line each. */
-const RESEARCH = [
-  { title: "Concept Control &amp; Safety",          text: "Steering generative models toward &mdash; and away from &mdash; concepts at test time." },
-  { title: "Interpretability",                      text: "Reading model internals with sparse autoencoders and counterfactuals." },
-  { title: "Multimodal Reasoning",                  text: "How MLLMs integrate vision, audio, and text &mdash; and when to trust each." },
-  { title: "Perceptual Quality &amp; Fairness",     text: "How humans perceive image and video quality; fair, bias-aware vision." },
-  { title: "Robust &amp; Efficient Generation",     text: "Faster, more reliable diffusion sampling under pressure." },
-];
-
 const PEOPLE = {
   phd: [
     /* Fields: name, role, years, note (short focus), coadvisor, photo, links */
@@ -190,14 +181,4 @@ const PUBS = [
     venue: "Preprint · arXiv", year: "2024",
     fig: "img/papers/2411.16725.jpg",
     links: { arXiv: "https://arxiv.org/abs/2411.16725" } },
-];
-
-const NEWS = [
-  { date: "Sep 2026", text: "Welcome to our new members <strong>Nazia Tasnim</strong>, <strong>Keanu Nichols</strong>, <strong>Ying Huang</strong>, <strong>Zhuoqi (Adam) Chen</strong>, <strong>Sanjana Sanjeev Kumar</strong>, and <strong>Snigdha Agarwal</strong>!" },
-  { date: "Apr 2026", text: "Two papers accepted at <strong>CVPR 2026</strong> &mdash; &ldquo;Some Modalities Are More Equal Than Others&rdquo; (Findings) and <strong>DDiT</strong> (Spotlight)." },
-  { date: "Feb 2026", text: "The lab&rsquo;s work on <strong>AI assistants for pediatric emergency care</strong> was covered by BU News." },
-  { date: "Dec 2025", text: "Prof. Ghadiyaram was interviewed by <strong>Computer Vision News</strong>." },
-  { date: "2025",     text: "Prof. Ghadiyaram was awarded the <strong>NAIRR Deep Partnership</strong> program and the <strong>Moorman&ndash;Simon Interdisciplinary Career Development Professorship</strong> (2025&ndash;2028)." },
-  { date: "2025",     text: "Serving as <strong>Area Chair</strong> for the CVPR 2026 Broadening Participation track; invited talks at MILA, Northeastern, NSF ENCORE, and ICCV&rsquo;25 workshops." },
-  { date: "2024",     text: "The group is <strong>founded</strong> at Boston University and welcomes its first PhD cohort." },
 ];

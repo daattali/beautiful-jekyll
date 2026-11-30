@@ -62,16 +62,6 @@ function renderPI() {
   });
 }
 
-/* ── Research ─────────────────────────────── */
-function renderResearch() {
-  const grid = $("#research-grid");
-  RESEARCH.forEach((r, i) => {
-    const c = el("article", "rcard reveal");
-    c.innerHTML = `<span class="rcard__n">0${i + 1}</span><h3>${r.title}</h3><p>${r.text}</p>`;
-    grid.appendChild(c);
-  });
-}
-
 /* ── People ───────────────────────────────── */
 function personCard(p) {
   const c = el("article", "pcard reveal");
@@ -184,16 +174,6 @@ function initLightbox() {
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) close(); });
 }
 
-/* ── News ─────────────────────────────────── */
-function renderNews() {
-  const list = $("#newsList");
-  NEWS.forEach(n => {
-    const li = el("li", "reveal");
-    li.innerHTML = `<div class="news__date">${n.date}</div><div class="news__text">${n.text}</div>`;
-    list.appendChild(li);
-  });
-}
-
 /* ── Interactions ─────────────────────────── */
 function initUI() {
   $("#year").textContent = new Date().getFullYear();
@@ -234,10 +214,8 @@ function initUI() {
 document.addEventListener("DOMContentLoaded", () => {
   renderHero();
   renderPI();
-  renderResearch();
   renderPeople();
   renderPubs();
-  renderNews();
   initLightbox();
   initUI();
 });
