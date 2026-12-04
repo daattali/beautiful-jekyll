@@ -1,10 +1,12 @@
 ---
 layout: post
+date: 2025-11-23
+course: XCS224N
 title: "XCS224N Assignment 4"
 subtitle: "Building a neural machine translation model for Stanford's NLP with Deep Learning course"
 gh-repo: avnit/XCS224N-A4
 gh-badge: [star, fork]
-tags: [projects, python, ai-agents, learning]
+tags: [stanford-course-work, xcs224n, nlp, python]
 comments: false
 ---
 

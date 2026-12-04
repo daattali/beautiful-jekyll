@@ -1,10 +1,12 @@
 ---
 layout: post
+date: 2025-04-19
+course: XCS224N
 title: "XCS224N Handouts"
 subtitle: "Lecture notes and readings for Stanford's NLP with deep learning course"
 gh-repo: avnit/XCS224N-Handouts
 gh-badge: [star, fork]
-tags: [projects, machine-learning, learning]
+tags: [stanford-course-work, xcs224n, nlp, machine-learning]
 comments: false
 ---
 

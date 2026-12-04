@@ -1,0 +1,93 @@
+name: Sync content from GitHub and Medium
+
+# Pulls public repos from github.com/avnit and articles from medium.com/@avnitbambah,
+# updates posts with scripts/sync_content.py, checks the site still builds, then
+# commits and pushes any changes to the default branch.
+#
+# Routing rules (see CLAUDE.md): repos named XCS* go to the Stanford Course Work
+# collection, never the main feed; a Medium article about a repo is joined to
+# that repo's post; hand-edited posts are never overwritten.
+
+on:
+  schedule:
+    - cron: '0 8 */2 * *'  # 08:00 UTC (midnight PST) on odd days of the month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-content
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync posts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+
+      - name: Install sync dependencies
+        run: pip install pyyaml==6.0.2 defusedxml==0.7.1
+
+      - name: Sync posts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/sync_content.py
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git status --short
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No content changes."
+          fi
+
+      - uses: ruby/setup-ruby@651ff0d62c5c79bed6d53ec518387aae20e72c1a # v1
+        if: steps.diff.outputs.changed == 'true'
+        with:
+          ruby-version: '3.3'
+
+      - name: Build site (Jekyll 3 and 4)
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          JEKYLL_ENV: production
+        run: |
+          bundle install && bundle exec appraisal install
+          bundle exec appraisal jekyll build --future --strict_front_matter
+
+      - name: Check no XCS repo is in the main feed
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          if grep -il 'github.com/avnit/xcs' _site/index.html _site/feed.xml; then
+            echo "::error::An XCS* repo leaked into the main feed"; exit 1
+          fi
+          if grep -l -i '^gh-repo: *[^/]*/xcs' _posts/* ; then
+            echo "::error::An XCS* post is in _posts instead of _stanford_course_work"; exit 1
+          fi
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A _posts _stanford_course_work _redirects _data
+          git commit -m "Sync posts from GitHub and Medium"
+          git push
+
+      - name: Request a GitHub Pages build
+        # Pushes made with GITHUB_TOKEN don't always start the branch-based Pages build.
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the next push will rebuild the site."

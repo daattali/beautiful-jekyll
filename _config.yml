@@ -22,6 +22,7 @@ author: Avnit Bambah
 navbar-links:
   About Me: "aboutme"
   Projects: "tags#projects"
+  Stanford Course Work: "stanford-course-work"
   GitHub: "https://github.com/avnit"
 
 ################
@@ -268,6 +269,16 @@ permalink: /:year-:month-:day-:title/
 # Show all posts on a single page (no pagination)
 paginate: 200
 
+# Stanford SCPD coursework (repos named XCS*) lives in its own collection so it
+# never appears in site.posts: the home feed, RSS feed and tag index stay clean.
+# scripts/sync_content.py routes new XCS* repos here automatically.
+collections:
+  redirects:
+    output: true
+  stanford_course_work:
+    output: true
+    permalink: /stanford-course-work/:name/
+
 kramdown:
   input: GFM
 
@@ -281,6 +292,14 @@ defaults:
       layout: "post"
       comments: true  # add comments to all blog posts
       social-share: true # add social media sharing buttons to all blog posts
+  -
+    scope:
+      path: ""
+      type: "stanford_course_work"
+    values:
+      layout: "post"
+      comments: false
+      social-share: true
   -
     scope:
       path: "" # any file that's not a post will be a "page" layout by default

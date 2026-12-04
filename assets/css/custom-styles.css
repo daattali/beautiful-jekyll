@@ -347,3 +347,10 @@ footer p.copyright, footer .theme-by { color: var(--ink-muted) !important; }
   .posts-list { grid-template-columns: 1fr; }
   .navbar-custom { background: rgba(255, 255, 255, 0.97) !important; }
 }
+
+/* Active top-nav tab (set in _includes/nav.html) */
+.navbar-custom .navbar-nav .nav-item.active .nav-link {
+  color: var(--ink) !important;
+  font-weight: 700;
+  background: var(--surface-container-high);
+}

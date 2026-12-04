@@ -1,0 +1,39 @@
+---
+layout: page
+title: Stanford Course Work
+subtitle: Coursework from Stanford's SCPD AI professional program (XCS courses)
+permalink: /stanford-course-work/
+---
+
+{% assign date_format = site.date_format | default: "%B %-d, %Y" %}
+{%- assign entries = site.stanford_course_work | sort: "date" | reverse -%}
+{%- assign courses = entries | group_by: "course" | sort: "name" -%}
+
+<p>
+  Repositories from <a href="https://github.com/avnit">github.com/avnit</a> whose names start with
+  <code>XCS</code> are Stanford SCPD coursework. They are listed here rather than in the main blog feed
+  or the <a href="{{ '/tags#projects' | relative_url }}">Projects</a> index.
+</p>
+
+{%- for course in courses -%}
+  <a href="#{{- course.name | slugify -}}" class="btn btn-primary tag-btn"><i class="fas fa-graduation-cap" aria-hidden="true"></i>&nbsp;{{- course.name | escape -}}&nbsp;({{ course.items.size }})</a>
+{%- endfor -%}
+
+<div id="full-tags-list">
+{%- for course in courses -%}
+  <h2 id="{{- course.name | slugify -}}" class="linked-section">
+    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+    &nbsp;{{- course.name | escape -}}&nbsp;({{ course.items.size }})
+  </h2>
+  <div class="post-list">
+    {%- for doc in course.items -%}
+      <div class="tag-entry">
+        <a href="{{ doc.url | relative_url }}">{{- doc.title | strip_html -}}</a>
+        <div class="entry-date">
+          <time datetime="{{- doc.date | date_to_xmlschema -}}">{{- doc.date | date: date_format -}}</time>
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+{%- endfor -%}
+</div>

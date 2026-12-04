@@ -1,0 +1,15 @@
+# Settings for scripts/sync_content.py (run by .github/workflows/sync-content.yml).
+
+# Public repos under github.com/avnit that never get a post.
+exclude_repos:
+  - ce-skills                              # held back: appears to contain non-public material
+  - codemender-gemini-action-main-abambah  # held back: appears to contain non-public material
+  - codemender-runner-mcp                  # held back: contains internal Google docs (go/ links, @google.com authors)
+  - Lab07-codemender-deploy-02             # held back: bundles a copy of codemender-runner-mcp's internal docs
+  - avnit.github.io                        # the old personal-site repo; covered by "How this site is built"
+
+# Pin a Medium article to the repo it covers, or to nothing (null) to stop an
+# automatic pairing. Key: the article slug (last part of its Medium URL).
+# The script otherwise pairs an article with a repo when the article links
+# github.com/avnit/<repo> or the repo name appears in the article slug.
+medium_repo_map: {}

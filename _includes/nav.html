@@ -25,8 +25,13 @@
             </div>
           </li>
         {% else %}
-          <li class="nav-item">
-            <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
+          {%- assign link_active = false -%}
+          {%- unless link[1] contains '#' or link[1] contains '://' -%}
+            {%- assign link_path = link[1] | prepend: '/' | replace: '//', '/' -%}
+            {%- if link_path != '/' and page.url contains link_path -%}{%- assign link_active = true -%}{%- endif -%}
+          {%- endunless -%}
+          <li class="nav-item{% if link_active %} active{% endif %}">
+            <a class="nav-link" href="{{ link[1] | relative_url }}"{% if link_active %} aria-current="page"{% endif %}>{{ link[0] }}</a>
           </li>
         {%- endif -%}
       {%- endfor -%}
