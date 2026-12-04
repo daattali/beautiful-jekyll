@@ -1,0 +1,69 @@
+# Checks that run on every pull request and on every push to master.
+# GitHub Pages publishes master as soon as it changes, so these are the
+# last chance to catch a mistake before it is live.
+name: Site checks
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and check the site
+    runs-on: ubuntu-latest
+    env:
+      BUNDLE_GEMFILE: ${{ github.workspace }}/.github/ci/Gemfile
+      PAGES_REPO_NWO: ${{ github.repository }}
+      JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      JEKYLL_ENV: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      # the same Jekyll and plugins as GitHub Pages; broken front matter fails the build
+      - name: Build the site as GitHub Pages does
+        run: bundle exec jekyll build --strict_front_matter --baseurl ""
+
+      # documents such as proposals, budgets or drafts should never be published
+      - name: No office documents in the published site
+        run: |
+          found=$(find _site -type f \( -iname '*.doc' -o -iname '*.docx' -o -iname '*.xls' -o -iname '*.xlsx' \
+            -o -iname '*.ppt' -o -iname '*.pptx' -o -iname '*.odt' -o -iname '*.ods' -o -iname '*.odp' \))
+          if [ -n "$found" ]; then
+            echo "$found" | while read -r f; do
+              echo "::error file=${f#_site/}::This document would be published on the website. Remove it from the repository, or add it to 'exclude' in _config.yml if it must stay."
+            done
+            exit 1
+          fi
+
+      - name: No very large files in the published site
+        run: |
+          big=$(find _site -type f -size +5M)
+          if [ -n "$big" ]; then
+            echo "$big" | while read -r f; do echo "::error file=${f#_site/}::Larger than 5 MB. Compress it or host it elsewhere."; done
+            exit 1
+          fi
+
+      # broken internal links, missing images, images without alt text, missing scripts
+      - name: Check links, images and scripts
+        run: bundle exec htmlproofer _site --disable-external --allow-hash-href
+
+      - name: Check JavaScript syntax
+        run: find _site/assets/js -name '*.js' -print0 | xargs -0 -n1 node --check
+
+  spelling:
+    name: Spelling
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # settings and the files it skips are in _typos.toml
+      - uses: crate-ci/typos@v1
