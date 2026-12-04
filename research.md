@@ -1,147 +1,47 @@
 ---
 layout: page
-title: Research Approach
-subtitle: Computational Methods for Understanding Social Tipping Points
+title: Research
+subtitle: Methods and work packages
 ---
 
-COMTIP employs cutting-edge computational science methodologies to understand and predict social tipping points in public health contexts. Our research combines theoretical foundations with practical applications to create actionable insights for policymakers.
+## The question
 
-## Research Framework
+Social tipping points are moments when a critical mass of people, communities or institutions adopts a new practice, and the change then sustains and spreads itself (Lenton et al., 2022). They can help public health and sustainability goals, for example through faster shifts in diet. They can also work against them, for example when misinformation spreads.
 
-### 🎯 **Core Research Questions**
+Policymakers want to know two things. Which interventions make a desirable tipping point more likely? And how can you tell that a population is getting close to one? COMTIP develops computational methods to answer both questions, and tests them on two problems that RIVM already works on.
 
-1. **How can we identify early warning signals** of social tipping points in public health behaviors?
-2. **What computational models** best capture the complex dynamics of social change?
-3. **How can policymakers leverage** tipping point dynamics to promote positive health outcomes?
-4. **What role do social networks play** in accelerating or inhibiting behavioral change?
+## Approach
 
----
+We combine three methods:
 
-## Methodology
+- **Agent-based models (ABMs).** Each agent is an individual with its own traits, context and social contacts. We run the model under different scenarios and interventions and look for abrupt, self-reinforcing shifts at the population level.
+- **Causal loop diagrams (CLDs).** These map the feedback loops between the factors that drive a behaviour. They give the agent-based model its structure.
+- **Group model building (GMB).** We build and check the causal loop diagrams in sessions with domain experts and stakeholders. This grounds the models in what RIVM and its partners know about the problem.
 
-### 1. Agent-Based Modeling (ABM)
+## Work packages
 
-<div class="research-method">
-  <h4>🤖 Individual-Level Simulation</h4>
-  <p>We develop sophisticated agent-based models that simulate individual decision-making processes within social networks. Each agent represents a person with unique characteristics, preferences, and social connections.</p>
-  
-  <ul>
-    <li><strong>Behavioral Rules:</strong> Evidence-based decision-making algorithms</li>
-    <li><strong>Social Influence:</strong> Peer effects and network dynamics</li>
-    <li><strong>Heterogeneity:</strong> Diverse population characteristics</li>
-    <li><strong>Adaptation:</strong> Learning and behavior modification over time</li>
-  </ul>
-</div>
+### WP1 — Project management
 
-### 2. Network Science
+RIVM and UvA researchers coordinate both work packages and meet at least once a month.
 
-<div class="research-method">
-  <h4>🕸️ Social Network Analysis</h4>
-  <p>Understanding how social connections facilitate or hinder the spread of health behaviors is crucial for identifying tipping points.</p>
-  
-  <ul>
-    <li><strong>Network Topology:</strong> Structure and connectivity patterns</li>
-    <li><strong>Influence Propagation:</strong> How behaviors spread through networks</li>
-    <li><strong>Critical Nodes:</strong> Identifying influential individuals or groups</li>
-    <li><strong>Network Resilience:</strong> Stability under various interventions</li>
-  </ul>
-</div>
+### WP2 — Healthy food choices (PhD)
 
-### 3. Complex Systems Theory
+- Find out how personal, social and urban factors contribute to healthy and unhealthy food choices, which relate to diseases such as obesity and diabetes.
+- Develop methods to identify social tipping points in agent-based models of dietary change.
+- Test the effect of health campaigns on food choice in the model.
+- Co-design interventions at several scales, from individuals to communities.
 
-<div class="research-method">
-  <h4>⚡ Emergence and Nonlinearity</h4>
-  <p>Social tipping points are emergent phenomena that arise from the complex interactions of many individuals. We apply complexity science principles to understand these dynamics.</p>
-  
-  <ul>
-    <li><strong>Phase Transitions:</strong> Critical thresholds for system-wide change</li>
-    <li><strong>Feedback Loops:</strong> Self-reinforcing and self-correcting mechanisms</li>
-    <li><strong>Emergence:</strong> System-level properties from individual interactions</li>
-    <li><strong>Nonlinear Dynamics:</strong> Small changes with large effects</li>
-  </ul>
-</div>
+This work builds on the causal loop diagram from the RIVM project BEDOELD. BEDOELD looks at individual citizens' capacity to act. COMTIP looks at how individual choices add up to change across society.
 
-### 4. Data Integration
+### WP3 — Energy transition (postdoc)
 
-<div class="research-method">
-  <h4>📊 Multi-Source Data Fusion</h4>
-  <p>Our models integrate diverse data sources to create comprehensive and realistic simulations of social dynamics.</p>
-  
-  <ul>
-    <li><strong>Survey Data:</strong> Attitudes, beliefs, and reported behaviors</li>
-    <li><strong>Administrative Data:</strong> Health records and policy outcomes</li>
-    <li><strong>Social Media Data:</strong> Real-time sentiment and behavior indicators</li>
-    <li><strong>Demographic Data:</strong> Population characteristics and trends</li>
-  </ul>
-</div>
+- Develop a method that combines local context (economic, social, urban) with psychological factors in models of energy-related behaviour in the Netherlands.
+- Develop methods to identify social tipping points in agent-based models of this behaviour.
+- Show how different incentives speed up or slow down adoption.
 
----
+## Planned outputs
 
-## Research Phases
-
-### Phase 1: Model Development (Months 1-12)
-- **Literature Review:** Comprehensive analysis of existing tipping point research
-- **Data Collection:** Gathering and preprocessing relevant datasets
-- **Model Architecture:** Designing the computational framework
-- **Initial Validation:** Testing model components against known phenomena
-
-### Phase 2: Calibration & Validation (Months 13-24)
-- **Parameter Estimation:** Calibrating model parameters using real-world data
-- **Sensitivity Analysis:** Understanding model robustness and uncertainty
-- **Historical Validation:** Testing against past social tipping events
-- **Cross-Validation:** Ensuring model generalizability
-
-### Phase 3: Application & Policy Testing (Months 25-36)
-- **Scenario Analysis:** Exploring different policy interventions
-- **Stakeholder Engagement:** Working with policymakers and communities
-- **Policy Simulation:** Testing intervention strategies in virtual environments
-- **Impact Assessment:** Evaluating potential real-world outcomes
-
----
-
-## Innovation & Impact
-
-### 🔬 **Scientific Innovation**
-
-- **Novel Computational Methods:** Advanced algorithms for social simulation
-- **Interdisciplinary Integration:** Combining insights from multiple fields
-- **Scalable Models:** From individual to population-level dynamics
-- **Real-Time Adaptation:** Models that learn and evolve with new data
-
-### 🌍 **Societal Impact**
-
-- **Evidence-Based Policy:** Supporting informed decision-making
-- **Early Warning Systems:** Detecting emerging social trends
-- **Intervention Optimization:** Maximizing policy effectiveness
-- **Public Health Improvement:** Promoting positive behavioral change
-
-### 🤝 **Collaborative Approach**
-
-- **Participatory Research:** Involving communities in the research process
-- **Stakeholder Co-Design:** Developing solutions with end-users
-- **Knowledge Translation:** Making research accessible to practitioners
-- **Capacity Building:** Training the next generation of researchers
-
----
-
-## Expected Outcomes
-
-### Academic Contributions
-- High-impact publications in computational science and public health journals
-- Open-source computational tools and models
-- Methodological advances in social simulation
-- Training materials and educational resources
-
-### Policy Applications
-- Decision-support tools for public health officials
-- Evidence-based intervention strategies
-- Early warning systems for social change
-- Best practices for leveraging social tipping points
-
-### Long-term Vision
-COMTIP aims to establish computational modeling as a standard tool in public health policy, enabling more effective and efficient interventions that harness the power of social dynamics to improve population health outcomes.
-
-<div class="text-center mt-4">
-  <a href="/partners" class="btn btn-outline-primary">Meet Our Research Team</a>
-  <a href="/contact" class="btn btn-primary ml-2">Collaborate With Us</a>
-</div>
+- A method for modelling social tipping points that can be reused in other domains.
+- Open modelling tools.
+- Evidence-based recommendations for public health interventions.
+- A visual tool that shows model results to policymakers, developed with the UvA Visualisation Lab.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#10213a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30.14 12.92A14 14 0 0 1 37.97 26.48M31.83 37.11A14 14 0 0 1 16.17 37.11M10.03 26.48A14 14 0 0 1 17.86 12.92" stroke="#1f7a8c"/>
+  <path d="M40.4 23.24L37.97 26.48L36.01 22.93M17.76 40.83L16.17 37.11L20.22 37.18M13.84 12.43L17.86 12.92L15.77 16.38" stroke="#1f7a8c"/>
+  <path d="M40.53 23.91h3.2M42.13 22.31v3.2M14.71 41.99h3.2M16.31 40.39v3.2M11.96 10.59h3.2M13.56 8.99v3.2" stroke="#1f7a8c" stroke-width="1.2"/>
+  <circle cx="24" cy="11.5" r="5.2" fill="#fff"/>
+  <circle cx="24" cy="11.5" r="2.3" fill="#d98a1c" stroke="none"/>
+  <circle cx="36.12" cy="32.5" r="5.2" fill="#fff"/>
+  <circle cx="36.12" cy="32.5" r="2.3" fill="#10213a" stroke="none"/>
+  <circle cx="11.88" cy="32.5" r="5.2" fill="#fff"/>
+  <circle cx="11.88" cy="32.5" r="2.3" fill="#10213a" stroke="none"/>
+  <path d="M28.6 23.2a5.2 5.2 0 1 0 .3 4.6" stroke="#d98a1c" stroke-width="1.3"/>
+  <path d="m26.6 22.4 2.1.9.6-2.2" stroke="#d98a1c" stroke-width="1.3"/>
+  <text x="24" y="27.4" font-family="Helvetica, Arial, sans-serif" font-size="5.4" font-weight="700" fill="#b0640e" stroke="none" text-anchor="middle">R</text>
+</svg>
