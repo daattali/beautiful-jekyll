@@ -1,0 +1,13 @@
+# Gems for the site checks in .github/workflows/site-checks.yml.
+# github-pages pins the same Jekyll and plugins that GitHub Pages uses to
+# publish this site, so a build that passes here also builds there.
+source "https://rubygems.org"
+
+gem "github-pages", group: :jekyll_plugins
+gem "html-proofer", "~> 5.0"
+gem "webrick"
+# no longer bundled with newer Rubies, but needed by Jekyll 3
+gem "base64"
+gem "bigdecimal"
+gem "csv"
+gem "logger"

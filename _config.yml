@@ -282,6 +282,11 @@ defaults:
 
 # Exclude these files from production site
 exclude:
+  # internal project documents: never publish these on the website
+  - "*.docx"
+  - Appraisals
+  - beautiful-jekyll-theme.gemspec
+  - staticman.yml
   - CHANGELOG.md
   - CNAME
   - Gemfile

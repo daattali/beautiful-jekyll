@@ -1,5 +1,12 @@
-Please note that if you are trying to update **your** website, this is the wrong place to do so. Please carefully follow the Beautiful Jekyll instructions (found at https://github.com/daattali/beautiful-jekyll#readme) and make sure you submit changes to **your** version of the project.
+## What changes
 
-If your intention is to submit a Pull Request, please describe what your pull request achieves.
+<!-- One or two sentences. -->
 
-Thank you!
+## Before merging
+
+GitHub Pages publishes `master` as soon as this is merged.
+
+- [ ] The site checks below are green
+- [ ] I looked at the change in a browser, on a laptop and on a phone
+- [ ] Names, titles and affiliations are spelled the way the people themselves write them
+- [ ] Nothing here is internal: proposals, budgets, drafts, unpublished results or personal contact details

@@ -1,0 +1,13 @@
+# Spell check for the site's own content (.github/workflows/site-checks.yml).
+# Files that come from the beautiful-jekyll theme, generated data and binaries
+# are skipped. To accept a word the checker flags, add it under
+# [default.extend-words] as  word = "word".
+[files]
+extend-exclude = [
+  "CHANGELOG.md", "README.md", "LICENSE", "Appraisals", "*.gemspec", "staticman.yml",
+  "_includes/", "_layouts/", "_data/", "_posts/", "feed.xml", "tags.html",
+  "assets/js/beautifuljekyll.js", "assets/js/staticman.js", "assets/css/beautifuljekyll*.css",
+  "assets/css/bootstrap*.css", "assets/js/nl-data.js", "assets/fonts/", "assets/img/", "*.docx",
+]
+
+[default.extend-words]
