@@ -1,48 +1,116 @@
 ---
-layout: home
-title: COMTIP
-subtitle: Computational Modelling for Social Tipping Points
-cover-img: /assets/img/bgimage.png
+layout: null
 ---
-
-<div class="main-explain-area jumbotron">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <h2>Understanding Social Tipping Points Through Computational Modelling</h2>
-        <p class="lead">COMTIP is a collaborative research initiative between the University of Amsterdam's Computational Science Lab, POLDER Simulation Center, and the Dutch National Institute for Public Health and the Environment (RIVM). Our mission is to develop advanced computational models to understand and predict social tipping points in complex societal systems.</p>
-        
-        <div class="row mt-4">
-          <div class="col-md-4">
-            <div class="card h-100">
-              <div class="card-body">
-                <h5 class="card-title">🔬 Research Focus</h5>
-                <p class="card-text">Developing computational models to understand how small changes can lead to large-scale social transformations and tipping points.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card h-100">
-              <div class="card-body">
-                <h5 class="card-title">🤝 Collaboration</h5>
-                <p class="card-text">Bringing together expertise from computational science, complexity theory, and public health policy to address real-world challenges.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card h-100">
-              <div class="card-body">
-                <h5 class="card-title">📊 Impact</h5>
-                <p class="card-text">Supporting evidence-based policymaking through advanced simulation tools and data-driven insights into social dynamics.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="text-center mt-4">
-          <a href="/about" class="btn btn-primary btn-lg">Learn More About Our Research</a>
-        </div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="COMTIP builds computational models of social tipping points in healthy food choices and the energy transition. A project of RIVM and the University of Amsterdam.">
+  <meta name="theme-color" content="#0a1626">
+  <title>COMTIP — Computational Modelling of Social Tipping Points</title>
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <script src="assets/js/nl-data.js" defer></script>
+  <script src="assets/js/tipping-model.js" defer></script>
+  <script src="assets/js/dual.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="hero">
+    <div class="stage">
+      <canvas class="net-canvas" role="img" aria-label="An animation. Dots for the people of the Netherlands lift off a map onto a folded surface, the cusp catastrophe. As pressure rises each person rides the lower sheet and jumps to the upper sheet when they adopt a new behaviour, until the whole society has tipped.">A society of people in the Netherlands, and the cusp surface on which their behaviour tips.</canvas>
+      <nav class="topnav" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#team">Team</a><a href="#outputs">Outputs</a><a href="#contact">Contact</a></nav>
+      <div class="hero-copy">
+        <h1>COMTIP</h1>
+        <p class="tagline">Computational Modelling of Social Tipping Points. We study when a small push changes how a whole population behaves.</p>
+        <p class="who"><strong>RIVM Strategic Programme 2023–2026</strong>RIVM and the University of Amsterdam</p>
+        <p class="actions"><a class="btn primary" href="#research">Our research</a><a class="btn" href="#team">Team</a><a class="btn" href="https://github.com/comtipp">GitHub</a></p>
       </div>
     </div>
-  </div>
-</div>
+  </header>
+
+  <main id="main">
+    <section id="about" class="wrap split">
+      <h2>About</h2>
+      <div class="prose">
+        <p>A social tipping point is a moment when a change in attitudes, behaviour or policy becomes self-reinforcing and spreads quickly through a population.</p>
+        <p>COMTIP builds agent-based models of such changes and develops methods to detect when a population is close to one. We combine the models with group model building, so that RIVM researchers and stakeholders help shape and check them.</p>
+        <p>The project is a collaboration between RIVM, the Dutch National Institute for Public Health and the Environment, and the University of Amsterdam. It is part of RIVM’s Strategic Programme for 2023–2026.</p>
+      </div>
+    </section>
+
+    <section id="research" class="wrap split">
+      <h2>Research</h2>
+      <div class="cards">
+        <article class="i-food">
+          <div>
+            <h3>Healthy food choices</h3>
+            <p>How personal, social and urban factors shape what people eat, and which health campaigns could tip a population towards healthier diets. PhD project at RIVM.</p>
+          </div>
+        </article>
+        <article class="i-energy">
+          <div>
+            <h3>The energy transition</h3>
+            <p>How local economic and social context and psychology affect whether Dutch households adopt energy-saving behaviour, and which incentives speed that up. Postdoctoral project at the University of Amsterdam.</p>
+          </div>
+        </article>
+        <article class="i-loops">
+          <div>
+            <h3>Models built with stakeholders</h3>
+            <p>Causal loop diagrams, drawn up with experts in group model building sessions, give structure to agent-based models in which each agent is a person with their own traits and contacts.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="team" class="wrap split">
+      <h2>Team</h2>
+      <div>
+        <ul class="people">
+          <li><strong>Michael Lees</strong><span>Promotor, principal investigator</span><em>University of Amsterdam</em></li>
+          <li><strong>Vítor V. Vasconcelos</strong><span>Co-promotor, principal investigator</span><em>University of Amsterdam</em></li>
+          <li><strong>Mattijs Lambooij</strong><span>Co-promotor; leads healthy food choices</span><em>RIVM</em></li>
+          <li><strong>Liesbeth Claassen</strong><span>Leads the energy transition</span><em>RIVM</em></li>
+          <li><strong>Saskia Euser</strong><span>Project leader</span><em>RIVM</em></li>
+          <li><strong>Marga Ocke</strong><span>Advisor on food consumption</span><em>RIVM</em></li>
+          <li><strong>Rob Belleman</strong><span>Visualisation</span><em>UvA Visualisation Lab</em></li>
+          <li><strong>Kamiel Gülpen</strong><span>PhD researcher, healthy food choices</span><em>RIVM and University of Amsterdam</em></li>
+          <li><strong>Casper van Elteren</strong><span>Postdoctoral researcher, the energy transition</span><em>University of Amsterdam</em></li>
+        </ul>
+        <p class="partners">Partners: <a href="https://www.rivm.nl">RIVM</a> · <a href="https://polder.center">POLDER, Institute for Advanced Study</a> · <a href="https://uva.computationalscience.nl">Computational Science Lab, University of Amsterdam</a></p>
+      </div>
+    </section>
+
+    <section id="outputs" class="wrap split">
+      <h2>Outputs</h2>
+      <div class="papers">
+        <p class="lede">Papers, preprints and software will be listed here as they appear. Until then, these are the outputs the project is working towards.</p>
+        <article>
+          <p>Planned · Method</p>
+          <h3>A modelling framework for social tipping points</h3>
+          <p>A method that combines agent-based models, causal loop diagrams and group model building, and can be reused in other domains.</p>
+        </article>
+        <article>
+          <p>Planned · Software</p>
+          <h3>Open modelling tools</h3>
+          <p>Models and analysis code for both cases, published on <a href="https://github.com/comtipp">GitHub</a>.</p>
+        </article>
+        <article>
+          <p>Planned · Policy</p>
+          <h3>A visual tool for policymakers</h3>
+          <p>An interactive view of model results, developed with the UvA Visualisation Lab, together with recommendations for public health interventions.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="night">
+      <section id="contact" class="wrap split">
+        <h2>Get in touch</h2>
+        <div class="prose"><p>For questions about COMTIP, write to Michael Lees at <a href="mailto:m.h.lees@uva.nl">m.h.lees@uva.nl</a>.</p></div>
+      </section>
+    </div>
+  </main>
+  <footer class="night"><div class="wrap foot"><span>COMTIP · RIVM and the University of Amsterdam</span><span>Agent-based modelling · Social networks · Public health</span></div></footer>
+</body>
+</html>
