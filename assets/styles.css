@@ -114,8 +114,9 @@ main { min-height: 60vh; }
 .avatar i.a { background: var(--mosaic-a); }
 .avatar i.h { background: var(--mosaic-h); }
 .avatar img { grid-column: 1 / -1; grid-row: 1 / -1; width: 100%; height: 100%; object-fit: cover; }
-.avatar.photo { display: block; padding: 0; }
-.avatar.photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+/* photo sits inside a soft ring (the disc's background and thin border), sized in proportion to the circle */
+.avatar.photo { display: block; padding: calc(var(--avatar-size, 220px) * 0.064); }
+.avatar.photo img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 30%; }
 @media (max-width: 760px) {
   .about { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
   .about { --avatar-size: 200px; }
