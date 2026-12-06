@@ -171,7 +171,7 @@
 
   // reset: 0 normally; 0 → 1 at the end of the loop, when the map turns back
   // to how it started, so the next round can begin
-  const draw = (p, reset = 0) => {
+  const draw = (p, reset = 0, openingAlpha = 1) => {
     const ph = phase(p), { into, back, view } = ph;
     const m = ph.m + (M0 - ph.m) * reset;
     cyw = Math.cos(yaw); syw = Math.sin(yaw);
@@ -274,13 +274,13 @@
     }
     // the story, one fragment at a time
     let frag, alpha;
-    if (reset > 0) {                                  // the loop turns over: last line out, first line in
-      frag = reset < 0.5 ? STORY[STORY.length - 1] : STORY[0];
-      alpha = reset < 0.5 ? 1 - reset * 2 : reset * 2 - 1;
+    if (reset > 0) {                                  // fade out the last line; leave the map clear for the next round
+      frag = STORY[STORY.length - 1];
+      alpha = Math.max(0, 1 - reset * 2);
     } else {
       frag = STORY.find(([a, b]) => p >= a && p < b) || STORY[STORY.length - 1];
       const f = (p - frag[0]) / (frag[1] - frag[0]);
-      alpha = frag === STORY[0] ? ease((1 - f) / 0.2) : ease(f / 0.2) * ease((1 - f) / 0.2);
+      alpha = (frag === STORY[0] ? openingAlpha : ease(f / 0.2)) * ease((1 - f) / 0.2);
     }
     if (alpha > 0.01) {
       const big = Math.round(Math.min(36, Math.max(21, R * 0.11)));
@@ -335,8 +335,9 @@
   const STEPS = [[3, 0.05], [4, 0.3], [11, 0.8], [3.5, 0.97], [3.5, 0.97]];
   const RESET = 1.6;                                   // seconds to turn the map back
   const CYCLE = STEPS.reduce((t, s) => t + s[0], 0) + RESET;
-  const at = (clock) => {
-    let t = clock % CYCLE, p = 0.05;
+  const OPENING_DELAY = 0.75, OPENING_FADE = 0.5;         // seconds before and during the first caption fade-in
+  const at = (t) => {
+    let p = 0.05;
     for (const [d, to] of STEPS) {
       if (t < d) return { p: p + (to - p) * ease(t / d), reset: 0 };
       t -= d; p = to;
@@ -350,8 +351,9 @@
     last = now;
     clock += dt;
     yaw += dt * 0.12;
-    const s = at(clock);
-    draw(s.p, s.reset);
+    const t = clock % CYCLE;
+    const s = at(t);
+    draw(s.p, s.reset, ease((t - OPENING_DELAY) / OPENING_FADE));
     if (visible) raf = requestAnimationFrame(loop); else last = 0;
   };
 
