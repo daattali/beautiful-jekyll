@@ -99,7 +99,7 @@ main { min-height: 60vh; }
 .ambient { position: absolute; inset: 0 0 auto 0; height: min(100vh, 860px); z-index: -1; overflow: hidden; pointer-events: none;
   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%); mask-image: linear-gradient(to bottom, #000 55%, transparent 100%); }
 .ambient canvas { width: 100%; height: 100%; display: block; }
-.about { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 3rem; align-items: start; padding: 4rem 0 1rem; }
+.about { display: grid; grid-template-columns: minmax(0, 1fr) var(--avatar-size); gap: 3.5rem; align-items: start; padding: 4rem 0 1rem; --avatar-size: clamp(240px, 30vw, 320px); }
 .about h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.6rem, 6vw, 3.8rem); letter-spacing: -.035em; line-height: 1; }
 .about .subtitle { margin-top: .9rem; font-size: 1.15rem; color: var(--text-light); max-width: 36rem; }
 .about .bio { margin-top: 1.75rem; display: flex; flex-direction: column; gap: 1rem; max-width: 40rem; }
@@ -107,14 +107,17 @@ main { min-height: 60vh; }
 .socials a { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--divider); color: var(--text); font-size: .92rem; font-weight: 500; background: var(--bg); }
 .socials a:hover { border-color: var(--theme); color: var(--theme); text-decoration: none; }
 .socials svg { width: 17px; height: 17px; }
-.avatar { width: 220px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; padding: 14px; background: var(--bg-soft); border: 1px solid var(--divider); }
+.avatar { width: var(--avatar-size, 220px); align-self: center; justify-self: center; aspect-ratio: 1; border-radius: 50%; overflow: hidden; display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; padding: 14px; background: var(--bg-soft); border: 1px solid var(--divider); }
 .avatar i { border-radius: 3px; background: var(--tile); }
 .avatar i.a { background: var(--mosaic-a); }
 .avatar i.h { background: var(--mosaic-h); }
 .avatar img { grid-column: 1 / -1; grid-row: 1 / -1; width: 100%; height: 100%; object-fit: cover; }
+.avatar.photo { display: block; padding: 0; }
+.avatar.photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 @media (max-width: 760px) {
   .about { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
-  .avatar { order: -1; width: 140px; padding: 9px; gap: 2px; }
+  .about { --avatar-size: 200px; }
+  .avatar { order: -1; padding: 9px; gap: 2px; }
 }
 
 /* ---------- Spec rows (tools, CV download, off the clock) ---------- */
