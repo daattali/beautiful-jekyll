@@ -68,5 +68,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          # a new name for each attempt, so "Re-run all jobs" doesn't collide with the first attempt's upload
+          name: github-pages-${{ github.run_attempt }}
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
