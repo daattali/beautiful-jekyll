@@ -21,6 +21,8 @@ execute:
 
 R programmer focused on **clinical reporting** and **Teal dashboards** for pharma teams.
 
+My current website: [www.drorberel.com](https://www.drorberel.com/){.hero-link}
+
 [dror.berel\@gmail.com](mailto:dror.berel@gmail.com){.hero-link}
 
 ::: band

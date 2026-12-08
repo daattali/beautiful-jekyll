@@ -19,12 +19,16 @@ title: Dror Berel
 # Short description of your site
 description: professional page
 
+# Current website, linked from the banner on every page (remove to hide the banner)
+new-site-url: "https://www.drorberel.com/"
+
 # --- Navigation bar options --- #
 
 paginate_path: "/blog/page:num/"
 
 # List of links in the navigation bar
 navbar-links:
+  New Website: "https://www.drorberel.com/"
   About Me: "aboutme"
   Consulting: "consulting"
   Bioc2mlr: "https://github.com/drorberel/Bioc2mlr"
@@ -202,6 +206,11 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
+  - README.html
+  - "index backup.html"
+  - "img/Dror Berel-ResumeII.mht"
+  - consulting_teal.qmd
+  - drorberel.github.io.Rproj
   - Vagrantfile
 
 # prose.io config
