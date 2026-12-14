@@ -33,6 +33,6 @@ Terms: `GLOSSARY.md`. Templates for the Rundenbeitrag: `_posts/2025-11-01-sgm-ru
 ```
 
 - **Result**: in the heading as decimals (`2.5 - 3.5`), in the table's head cell with ½ (`2½-3½`).
-- **Bretter**: `1-0`, `0-1`, `½-½` or `0-0`, from the Heim side. A forfeit names the absent player as `FF`.
+- **Bretter**: `1-0`, `0-1`, `½-½` or `0-0`, from the Heim side. A Forfait names the absent player as `FF`.
 - **Spielfrei**: the file is the one line `### St. Gallen N (spielfrei)`.
 - **Teamcaptain's text**: below the table, in the author's wording, corrected as in the conventions of the `bericht-veroeffentlichen` skill, signed `_Vorname Nachname_`.

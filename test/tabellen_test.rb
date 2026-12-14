@@ -78,6 +78,16 @@ class TabellenTest < Minitest::Test
     end
   end
 
+  def test_hinweis_wenn_die_seite_swisschess_voraus_ist
+    t = team("sgm", 2027, 1)
+    hinweis = rueckstand_hinweis(t, 2, 3)
+    assert_match "SGM 2027 St. Gallen 1: HINWEIS: die Seite zeigt Runde 3, swisschess hat erst 2 Runden", hinweis
+    assert_match "Zwischentabelle veraltet", hinweis
+    assert_nil rueckstand_hinweis(t, 3, 3)
+    assert_nil rueckstand_hinweis(t, 3, 2)
+    assert_nil rueckstand_hinweis(t, 0, 0)
+  end
+
   def test_halbe_punkte_bleiben_zahlen
     assert_equal "34", zahl(34.0)
     assert_equal "26.5", zahl(26.5)
