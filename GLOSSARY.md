@@ -41,6 +41,10 @@ One match day of a **Gruppe**. Every **Mannschaft** in the group plays one match
 The result of one **Mannschaft** in one **Runde**: its match with every board's result, sometimes followed by a text from the **Teamcaptain**, or a note that the Mannschaft was spielfrei. Shown on the Mannschaft's page under that Runde.
 _Avoid_: Bericht alone
 
+**Forfait**:
+A board decided without a game because a player did not show up. The **Rundenbericht** shows `FF` in place of the absent player's name.
+_Avoid_: kampflos, Forfeit
+
 **Zwischentabelle**:
 The standings of a **Gruppe** while its **Saison** is still being played: each club team's rank, match points (MP) and board points (EP).
 _Avoid_: Rangliste (used for club tournaments), Tabelle alone
