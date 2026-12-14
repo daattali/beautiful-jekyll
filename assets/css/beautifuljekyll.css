@@ -130,6 +130,9 @@ img::-moz-selection {
 
 img {
   max-width: 100%;
+}
+
+:where(img[width]) {
   height: auto;
 }
 
