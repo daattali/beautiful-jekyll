@@ -42,6 +42,16 @@ class RundenberichteTest < Minitest::Test
     assert_empty problems(match(titel: "St. Gallen 2 - Réti 2 (2 - 1)", kopf: "2-1", bretter: ["1-0 FF", "0-1", "0-0", "1-0"]))
   end
 
+  def test_leere_spielerzelle_faellt_auf
+    bericht = match.sub("| 4 | A (2000) |", "| 4 |  |")
+    assert_equal ["#{BERICHT}: «St. Gallen 2 - Réti 2 (2.5 - 1.5)», Brett 4: Spieler fehlt (bei einem Forfait «FF» eintragen)"],
+                 problems(bericht)
+  end
+
+  def test_forfait_als_ff_besteht
+    assert_empty problems(match.sub("| 4 | A (2000) |", "| 4 | FF |"))
+  end
+
   def test_falsche_brettsumme_faellt_auf
     assert_equal ["#{BERICHT}: «St. Gallen 2 - Réti 2 (3 - 1)»: die Bretter ergeben 2.5-1.5, nicht 3-1"],
                  problems(match(titel: "St. Gallen 2 - Réti 2 (3 - 1)", kopf: "3-1"))

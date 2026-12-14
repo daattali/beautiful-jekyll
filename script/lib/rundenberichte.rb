@@ -6,6 +6,7 @@
 #     to the result in the heading, and the table's head cell ("a-b", as 2½-3½ or 2.5-3.5) says the same.
 #     A Brett's result is 1-0, 0-1, ½-½ or 0-0, optionally followed by a note ("1-0 FF"). Only the
 #     first table below a heading holds the Bretter; a later one (in the Teamcaptain's text) is skipped.
+#     Every Brett names both players; an absent one is written FF (a Forfait), never left empty.
 #     Headings without a table (a spielfrei Runde) are skipped; Bretter above the first heading are a problem.
 #   ruby script/lib/rundenberichte.rb   prints each problem and exits 1, or exits 0 (script/check runs it)
 # test/rundenberichte_test.rb tests it.
@@ -63,6 +64,9 @@ module Rundenberichte
       fehler = []
       zeilen.each do |zeile|
         zellen = zeile.split("|").map(&:strip)
+        if zellen[2].to_s.empty? || zellen[3].to_s.empty?
+          fehler << "«#{titel}», Brett #{zellen[1]}: Spieler fehlt (bei einem Forfait «FF» eintragen)"
+        end
         brett = paar(zellen[4].to_s.split.first.to_s)
         if brett.nil? || !ERLAUBT.include?(brett)
           fehler << "«#{titel}», Brett #{zellen[1]}: Resultat «#{zellen[4]}» unlesbar"
