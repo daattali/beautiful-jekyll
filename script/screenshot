@@ -57,7 +57,8 @@ fi
 
 tmp=$(mktemp -d "${TMPDIR:-/tmp}/screenshot.XXXXXX")
 server=
-trap '[[ -n "$server" ]] && kill "$server" 2>/dev/null; rm -rf "$tmp"' EXIT
+# wait reaps the server, so bash does not report it as "Terminated" with its whole source.
+trap '[[ -n "$server" ]] && { kill "$server" 2>/dev/null; wait "$server" 2>/dev/null || true; }; rm -rf "$tmp"' EXIT
 
 # Serves <site>, and at /__hoehe?<pfad> a page that loads <pfad> in a 1280 px frame and, once its
 # images are loaded, writes the page's height into its own body for --dump-dom to read.

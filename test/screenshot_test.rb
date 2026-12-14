@@ -35,6 +35,7 @@ class ScreenshotTest < Minitest::Test
     status, out, size = screenshot("_posts/2026-12-07-probe.md")
     assert_equal 0, status, out
     assert_equal [1280, 3000], size
+    assert_equal "", out.lines.reject { |l| l.include?(": 1280x") }.join, "output besides the image line"
   end
 
   def test_shoots_a_url_path

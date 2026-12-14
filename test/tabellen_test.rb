@@ -4,6 +4,7 @@
 # recorded with test/fixtures/aufnehmen). Run: ruby test/tabellen_test.rb (script/check runs it).
 
 require "minitest/autorun"
+require "tmpdir"
 load File.expand_path("../script/tabellen", __dir__)
 
 class TabellenTest < Minitest::Test
@@ -64,6 +65,27 @@ class TabellenTest < Minitest::Test
 
   def test_saisonliste_fehlt
     assert_raises(Fehler) { fehlende_saisons("sgm", {}, "u", 2026) }
+  end
+
+  def test_veroeffentlichte_runde_ist_der_hoechste_rundenbericht
+    Dir.mktmpdir do |root|
+      t = team("sgm", 2027, 1)
+      assert_equal 0, veroeffentlichte_runde(t, root)
+      dir = File.join(root, "_includes", "sgm", "2027", "sg1")
+      FileUtils.mkdir_p(dir)
+      %w[bericht-r2.md bericht-r10.md bericht-r3.md notiz.md].each { |f| File.write(File.join(dir, f), "") }
+      assert_equal 10, veroeffentlichte_runde(t, root)
+    end
+  end
+
+  def test_hinweis_wenn_die_seite_swisschess_voraus_ist
+    t = team("sgm", 2027, 1)
+    hinweis = rueckstand_hinweis(t, 2, 3)
+    assert_match "SGM 2027 St. Gallen 1: HINWEIS: die Seite zeigt Runde 3, swisschess hat erst 2 Runden", hinweis
+    assert_match "Zwischentabelle veraltet", hinweis
+    assert_nil rueckstand_hinweis(t, 3, 3)
+    assert_nil rueckstand_hinweis(t, 3, 2)
+    assert_nil rueckstand_hinweis(t, 0, 0)
   end
 
   def test_halbe_punkte_bleiben_zahlen

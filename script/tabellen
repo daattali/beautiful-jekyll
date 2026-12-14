@@ -33,6 +33,10 @@
 # It also fails if swisschess lists a season that has no pages here yet (set it up first: script/saison),
 # after updating every table it can.
 #
+# It prints a HINWEIS line (without failing) when a team's page shows a Runde swisschess has no results for yet
+# (a _includes/<wettbewerb>/<jahr>/sg<N>/bericht-r<runde>.md beyond the rounds played): its table is
+# then behind the page and must be updated once swisschess has the results.
+#
 # Exits non-zero if any table could not be updated or a season is missing.
 
 require "fileutils"
@@ -50,6 +54,12 @@ Team = Struct.new(:wettbewerb, :jahr, :nummer, :liga, :gruppe, keyword_init: tru
   def label = "#{wettbewerb.upcase} #{jahr} #{name}"
   def url = "https://swisschess.ch/de/t/#{wettbewerb}/#{jahr}/#{liga}/#{gruppe}"
   def datei = File.join(ROOT, "_data", "tabellen", wettbewerb, jahr.to_s, "sg#{nummer}.yml")
+end
+
+# The highest Runde with a Rundenbericht on the team's page, 0 if none.
+def veroeffentlichte_runde(team, root = ROOT)
+  Dir.glob(File.join(root, "_includes", team.wettbewerb, team.jahr.to_s, "sg#{team.nummer}", "bericht-r*.md"))
+     .filter_map { |f| File.basename(f)[/\Abericht-r(\d+)\.md\z/, 1]&.to_i }.max || 0
 end
 
 class Fehler < StandardError; end
@@ -170,6 +180,14 @@ def auswerten(state, team)
   }
 end
 
+# The warning that the team's page shows a later Runde than swisschess has results for; nil if not.
+def rueckstand_hinweis(team, gespielt, runde)
+  return nil unless runde > gespielt
+
+  "#{team.label}: HINWEIS: die Seite zeigt Runde #{runde}, swisschess hat erst #{gespielt} Runden: " \
+    "Zwischentabelle veraltet, script/tabellen nochmals laufen lassen, sobald swisschess die Resultate hat"
+end
+
 def aktualisieren(team)
   state = nuxt_state(holen(team.url), team.url)
   tabelle = auswerten(state, team)
@@ -183,6 +201,8 @@ def aktualisieren(team)
            end
   puts "#{team.label}: #{status}, #{tabelle[:gespielt]}/#{tabelle[:runden]} Runden gespielt" \
        "#{tabelle[:schluss] ? ", Schlusstabelle" : ""}"
+  hinweis = rueckstand_hinweis(team, tabelle[:gespielt], veroeffentlichte_runde(team))
+  puts hinweis if hinweis
   state
 end
 

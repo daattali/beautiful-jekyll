@@ -18,7 +18,7 @@ Terms: `GLOSSARY.md`. Templates for the Rundenbeitrag: `_posts/2025-11-01-sgm-ru
    - **Text**: a short, factual summary of every Mannschaft's result per Runde, written as `2.5:3.5` from St. Gallen's side. Name a home or away match only when the source says which it is: the order of a pairing does not tell. Then `Alle Zwischentabellen der laufenden <SMM|SGM>-Saison findet ihr [hier](/<smm|sgm>/<jahr>/sg1).`
    - **Rundenberichte**: the includes, St. Gallen 1 first; for several Runden under `## <runde>. Runde` each. Link the Zwischentabellen, since an embedded one shows later Runden too; after the last Runde, embed the Schlusstabellen instead.
    - Propose the title, subtitle and text to the user before going on. Done when the user agrees.
-6. **Check the Zwischentabellen**: run `script/tabellen` and review its diff as in step 2 of the `tabellen-aktualisieren` skill. A change goes into this branch; without one the tables are current. Either way, go on to step 7.
+6. **Check the Zwischentabellen**: run `script/tabellen` and review its diff as in step 2 of the `tabellen-aktualisieren` skill. A change goes into this branch. A `HINWEIS` means swisschess does not have the Runde yet: the tables stay behind, and the PR says they must be updated once it does. Either way, go on to step 7.
 7. **Verify**: `script/check` passes, and `script/screenshot` shows the Rundenbeitrag and one Mannschaft page as intended.
 8. **Publish**: on a new branch `bericht/<smm|sgm>-<jahr>-runde-<runde>[-<runde>…]` from `master`, commit, push, and open a PR. Done when the PR URL is in your reply to the user. Merging is the user's call.
 
@@ -33,6 +33,6 @@ Terms: `GLOSSARY.md`. Templates for the Rundenbeitrag: `_posts/2025-11-01-sgm-ru
 ```
 
 - **Result**: in the heading as decimals (`2.5 - 3.5`), in the table's head cell with ½ (`2½-3½`).
-- **Bretter**: `1-0`, `0-1`, `½-½` or `0-0`, from the Heim side. A forfeit names the absent player as `FF`.
+- **Bretter**: `1-0`, `0-1`, `½-½` or `0-0`, from the Heim side. A Forfait names the absent player as `FF`.
 - **Spielfrei**: the file is the one line `### St. Gallen N (spielfrei)`.
 - **Teamcaptain's text**: below the table, in the author's wording, corrected as in the conventions of the `bericht-veroeffentlichen` skill, signed `_Vorname Nachname_`.

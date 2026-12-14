@@ -20,6 +20,10 @@ Noah Fecker.
 
 {% include tabelle.html wettbewerb="sgm" jahr=2027 team=1 %}
 
+## 3. Runde - 12. Dezember 2026
+
+{% include sgm/2027/sg1/bericht-r3.md %}
+
 ## 2. Runde - 21. November 2026
 
 {% include sgm/2027/sg1/bericht-r2.md %}
