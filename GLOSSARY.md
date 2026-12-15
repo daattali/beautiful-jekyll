@@ -52,6 +52,12 @@ _Avoid_: Rangliste (used for club tournaments), Tabelle alone
 **Schlusstabelle**:
 The **Zwischentabelle** of a **Gruppe** after its last **Runde**.
 
+## Club tournaments
+
+**Rapidturnier**:
+One of the club's regular one-evening rapid tournaments on a Monday club night, sometimes with a seasonal name such as "Weihnachts-Rapidturnier". It has a winner but awards no title.
+_Avoid_: Rapidmeisterschaft (that names a title tournament, such as the Mädchen-Rapidmeisterschaft)
+
 ## Berichte
 
 **Gastbericht**:
