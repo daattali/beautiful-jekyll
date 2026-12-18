@@ -1,5 +1,7 @@
 # Publications
+
 <script src="https://emmatinney.github.io/research_map/research-map.js"></script>
+
 *Indicates student trainee
 ## 2026
 <!--**Emma M Tinney**, Khoshna Ande\*, Goretti Espana-Irla, Mark Nwakamma, Timothy P Morris. 
