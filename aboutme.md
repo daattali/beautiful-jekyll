@@ -6,7 +6,7 @@ subtitle:
 
 ## My Research
 
-I am a postdoctoral research fellow supported by the T32NS100663 MGH T32 Postdoctoral Training Program in Recovery and Restoration of CNS Health and Function, working at Spaulding Rehabilitation Hospital (Harvard Medical School / Mass General Brigham) in the Discovery Center for Brain Injury and Concussion Recovery. My research focuses on exercise neuroscience and brain health after traumatic brain injury (TBI), with a particular emphasis on lifestyle behaviors as a modifiable risk factor for brain and cognition. Through this T32 fellowship, I use multimodal neuroimaging approaches to understand how lifestyle behaviors shape brain health in TBI populations.
+I am a postdoctoral research fellow supported by the T32NS100663 MGH T32 Postdoctoral Training Program in Recovery and Restoration of CNS Health and Function, working at Spaulding Rehabilitation Hospital (Harvard Medical School / Mass General Brigham) in the Discovery Center for Brain Injury and Concussion Recovery. My research focuses on risk and resilience for brain health after traumatic brain injury (TBI), with a particular emphasis on lifestyle behaviors as a modifiable risk factor for brain and cognition. Through this T32 fellowship, I use multimodal neuroimaging approaches to understand how lifestyle behaviors shape brain health in TBI populations.
 
 ## My History
 I received my PhD in April 2026 from the Institute for Cognitive and Brain Health at Northeastern University. My doctoral research examined the bidirectional relationship between lifestyle factors, including sleep and exercise, and brain health in TBI and aging. 
