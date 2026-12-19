@@ -114,3 +114,29 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; }
   html { scroll-behavior: auto; }
   .posts-list .post-preview { transition: none; }
 }
+
+/* Navbar avatar: small circle at the left beside the name, instead of overlapping the links */
+.navbar-custom .avatar-container,
+.navbar-custom.top-nav-short .avatar-container,
+.navbar-custom.top-nav-regular .avatar-container {
+  left: 1rem;
+  top: 50%;
+  bottom: auto;
+  width: 2.75rem;
+  transform: translateY(-50%);
+  opacity: 1;
+  visibility: visible;
+}
+.navbar-custom .avatar-container .avatar-img-border,
+.navbar-custom.top-nav-regular .avatar-container .avatar-img-border {
+  margin-left: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--line);
+}
+.navbar-custom .avatar-container .avatar-img {
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.navbar-custom .navbar-brand { margin-left: 3.5rem; }
