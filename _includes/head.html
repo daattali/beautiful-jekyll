@@ -54,6 +54,10 @@
   <meta name="keywords" content="{{ site.keywords }}">
   {% endif %}
 
+  {% if site.disfora %}
+  <meta name="disfora-site-verification" content="{{ site.disfora }}">
+  {% endif %}
+
   {% if site.rss-description %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
   {% endif %}

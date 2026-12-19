@@ -205,6 +205,13 @@ footer-hover-col: "#0085A1"
 # To use CommentBox, sign up for a Project ID on https://commentbox.io
 #commentbox: "" # Project ID, e.g. "5694267682979840-proj"
 
+# To use Disfora comments: (1) Sign up at https://disfora.com and add your website,
+# (2) In the "Verify" step choose "Meta tag" and copy the code inside content="...",
+# (3) Uncomment the line below and paste the code, (4) Once your site is published, click "Verify" on Disfora,
+# (5) Optional, if your site has its own domain: add a CNAME record from comments.yourdomain.com
+# to comments.disfora.com so readers stay signed in, then click "Check subdomain" in Disfora's Settings
+#disfora: "" # Verification code, e.g. "4f1c2a9be0d34e7a8b6c5d2e1f0a9b8c"
+
 # To use Utterances comments: (0) uncomment the following section, (1) fill in
 # "repository" (make sure the repository is public), (2) Enable Issues in your repository,
 # (3) Install the Utterances app in your repository https://github.com/apps/utterances

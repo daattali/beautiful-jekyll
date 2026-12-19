@@ -149,6 +149,14 @@ img {
   }
 }
 
+/* Disfora comments use the colours and font from _config.yml. More options: https://disfora.com/docs/styles#css */
+[data-disfora-shadow-host] {
+  --dfs-surface: var(--page-col);
+  --dfs-surface-content: var(--text-col);
+  --dfs-accent: var(--link-col);
+  --dfs-font-family: var(--body-font);
+}
+
 /* --- Navbar --- */
 
 .navbar-custom {
