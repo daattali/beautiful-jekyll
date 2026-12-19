@@ -19,6 +19,7 @@
 - Upgraded font-awesome to 6.5.2 (#1330)
 - Fixed tables not having a scroll bar when wider than the page (usually happened on mobile) (#1452)
 - Add author name to RSS feed (#1442)
+- Added Disfora comments: set `disfora` in `_config.yml` to your Disfora verification code
 
 ## v6.0.1 (2023-06-08)
 
