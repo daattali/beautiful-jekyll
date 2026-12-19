@@ -116,17 +116,17 @@ navbar-var-length: false
 
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
-page-col: "#F5F5F5"
-text-col: "#404040"
-link-col: "#008AFF"
-hover-col: "#0085A1"
-navbar-col: "#FFE4E1"
-navbar-text-col: "#404040"
-navbar-border-col: "#FFE4E1"
-footer-col: "#FFE4E1"
-footer-text-col: "#777777"
-footer-link-col: "#404040"
-footer-hover-col: "#0085A1"
+page-col: "#FFFFFF"
+text-col: "#2B2F36"
+link-col: "#1F5FA8"
+hover-col: "#0B3D75"
+navbar-col: "#FFFFFF"
+navbar-text-col: "#1B2A41"
+navbar-border-col: "#D9DEE5"
+footer-col: "#F3F5F8"
+footer-text-col: "#4A5360"
+footer-link-col: "#1B2A41"
+footer-hover-col: "#0B3D75"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
 # instead of colour
@@ -139,8 +139,8 @@ footer-hover-col: "#0085A1"
 #mobile-theme-col: "#0085A1"
 
 # For any extra visual customization, you can include additional CSS files in every page on your site. List any custom CSS files here
-#site-css:
-#  - "/assets/css/custom-styles.css"
+site-css:
+  - "/assets/css/custom.css"
 
 # If you have common JavaScript files that should be included in every page, list them here
 #site-js:
