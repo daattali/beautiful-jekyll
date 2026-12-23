@@ -12,10 +12,11 @@
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="./assets/styles.css">
+<link rel="stylesheet" href="./assets/editorial.css">
 <script src="./assets/site.js" defer></script>
-<script src="./assets/ambient.js" defer></script>
+<script src="./assets/story.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,36 +28,253 @@
 <a href="./research/">Research</a>
 <a href="./publications/">Publications</a>
 <a href="./tools/">Tools</a>
-<a href="./cv/">CV</a>
+<a href="./experience/">Experience</a>
 </nav>
+<a class="nav-cv" href="./assets/Aarushi_Sehgal_CV.pdf" download>CV</a>
 <button type="button" class="theme-toggle" aria-label="Switch theme"></button>
 </div>
 </header>
 <main id="main">
-<div class="hero-zone">
-<div class="ambient" aria-hidden="true"><canvas></canvas></div>
 <div class="wrap">
-<section class="about">
+<section class="e-hero" aria-label="Introduction">
 <div>
-<h1>Aarushi Sehgal</h1>
-<p class="subtitle">I build statistical tools that find hidden mutations in repetitive DNA, and I’m working to carry them to patients.</p>
-<div class="bio">
-<p>My name is Aarushi Sehgal. I develop statistical and computational methods to detect hidden mutations in the most repetitive regions of the human genome, with a focus on how somatic mosaicism at short tandem repeats shapes cancer and neurological disease across diverse populations. I am currently a Ph.D. candidate in Computer Science &amp; Engineering at UC San Diego, advised by Prof. Melissa Gymrek. </p>
-<p>During my Ph.D., I created prancSTR, the first hypothesis-testing method for finding mosaic repeats without a matched control sample. I am now extending it to single-cell data with Boston Children's Hospital to trace cell lineages in patients with rare genetic disorders, and building pangenome tools that include underrepresented African genomes.</p>
-<p>After my Ph.D., I want to pursue translational and clinical medicine, taking computational discoveries the last mile to patients. I am open to exploring many different diseases and avenues in this space, wherever my background in statistics, machine learning and genomics can make a difference. Time spent across six hospital specialties at UC San Diego's medical center, and a summer working on cancer genomics at Exact Sciences, showed me how much the right data and tools matter when clinical decisions are made.</p>
-<p>I grew up in Hamirpur, a small town in Himachal Pradesh nestled in the Himalayan foothills, and received my B.Tech. in Computer Science & Engineering from NIT Hamirpur. Before starting my Ph.D., I applied machine learning to gut microbiome data at the University of British Columbia and to biomedical literature at Scripps Research, experiences that drew me toward computational biology.</p>
+<p class="label">PhD Candidate · Computer Science &amp; Engineering · UC San Diego</p>
+<h1>How do we find mutations hiding in only some of our cells?</h1>
+<p class="lede">No two cells in your body carry exactly the same genome. I build statistical tools that find these <em>mosaic</em> mutations in short tandem repeats, among the most error-prone stretches of our DNA, and study how they shape cancer and neurological disease across diverse populations.</p>
+<p class="e-now"><b>Now</b>Extending <a href="./tools/#prancstr">prancSTR</a> to single cells with Boston Children’s Hospital.</p>
+<p class="e-now"><b>Next</b>Translational and clinical medicine, wherever my skills can reach patients.</p>
 </div>
-<div class="socials">
-<a href="mailto:aasehgal@ucsd.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
-<a href="https://www.linkedin.com/in/aarushi-sehgal-352965124/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
-<a href="./assets/Aarushi_Sehgal_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>CV (PDF)</a>
+<div class="e-side">
+<div class="avatar photo"><img src="assets/profile.webp" alt="Aarushi Sehgal" width="600" height="600"></div>
+<div class="e-btns"><a class="dark" href="./assets/Aarushi_Sehgal_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>CV</a><a href="mailto:aasehgal@ucsd.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a href="https://www.linkedin.com/in/aarushi-sehgal-352965124/">LinkedIn</a></div>
+<p class="e-status">Gymrek Lab, UC San Diego · Advisor: Prof. Melissa Gymrek</p>
 </div>
-</div>
-<div class="avatar photo"><img src="assets/profile_2.png" alt="Aarushi Sehgal"></div>
 </section>
 </div>
-</div>
+<section class="story" id="story" aria-label="How mosaic mutations arise, and how I find them">
 <div class="wrap">
+<p class="label">The short version</p>
+<h2 class="story-h">One genome, many cells</h2>
+<p class="story-lede">Scroll to watch a tissue grow from a single cell and age to 80, then see how prancSTR finds the mutations that only some of its cells carry.</p>
+</div>
+<div class="wrap story-grid">
+<div class="story-text">
+<article class="chap" data-k="bulk">
+<div class="chead"><span class="bignum" aria-hidden="true">01</span><p class="cnum">01 · prancSTR · Bioinformatics 2024</p><h3>Mosaicism, one division at a time</h3><p class="cintro">Short tandem repeats are stretches of DNA where a short motif repeats, like CAG CAG CAG. Each time a cell copies its DNA, the copying machinery can slip and add or drop a unit.</p><div class="cchips"><span>Short tandem repeats</span><span>Somatic mosaicism</span><span>Statistical modeling</span></div></div>
+<div class="step" data-mode="zygote"><div><p class="kick">Day 0</p><p>Every cell in the body descends from one. At conception this repeat reads <b>CAG ×12</b>, and every daughter cell inherits that length.</p></div></div>
+<div class="step" data-mode="grow"><div><p class="kick">Development</p><p>As cells divide, a copy sometimes slips. A lineage that <b class="c-gain">gains a unit</b> or <b class="c-loss">loses one</b> passes the change to all its descendants, leaving a patch of cells that differ from the rest.</p></div></div>
+<div class="step" data-mode="age"><div><p class="kick">Aging</p><p>Divisions continue for a lifetime. New changes appear and some clones expand, so the tissue becomes a <b>mosaic</b>: a mix of genomes that grows with age.</p></div></div>
+<div class="step" data-mode="reads"><div><p class="kick">Sequencing</p><p>Sequencing a sample pools reads from thousands of cells. Most show the inherited ×12, but the PCR behind sequencing also slips (<b>stutter</b>), so a real mosaic signal is easy to mistake for noise.</p></div></div>
+<div class="step" data-mode="fit"><div><p class="kick">prancSTR</p><p>prancSTR models each repeat as germline alleles plus stutter, then asks whether an extra <b class="c-gain">mosaic allele</b> explains the reads better. It estimates the mosaic fraction and tests it statistically, with no matched control sample needed.</p></div></div>
+</article>
+<article class="chap" data-k="sc">
+<div class="chead"><span class="bignum" aria-hidden="true">02</span><p class="cnum">02 · Single cells · in progress</p><h3>Rebuilding a tissue’s family tree</h3><p class="cintro">With Boston Children’s Hospital, I’m extending prancSTR to single-cell data from patients with rare genetic disorders.</p><div class="cchips"><span>Single-cell genomics</span><span>Lineage tracing</span><span>Machine learning</span></div></div>
+<div class="step" data-mode="tree"><div><p class="kick">Lineage</p><p>Read one cell at a time and the same repeat changes become barcodes. Cells that share a change share an ancestor, so the pattern across many repeats rebuilds how the tissue grew, and where it went wrong.</p></div></div>
+</article>
+</div>
+<div class="story-vis">
+<div class="story-frame"><canvas aria-hidden="true"></canvas><div class="story-age" aria-hidden="true"></div><div class="story-hud" aria-hidden="true"></div>
+<div class="story-legend" aria-hidden="true"><span><i></i>Inherited length</span><span><i class="h"></i>Gained a unit</span><span><i class="a"></i>Lost a unit</span></div></div>
+<div class="story-tabs" role="group" aria-label="Jump to"><button type="button" data-k="bulk" aria-pressed="true">prancSTR</button><button type="button" data-k="sc" aria-pressed="false">Single cells</button></div>
+<p class="story-note">Scroll to move through each step. An illustrative simulation, not real data.</p>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section class="method" id="prancstr-overview">
+<div class="method-head">
+<div><p class="label">Methods &amp; software</p><h2>prancSTR</h2><p>The first hypothesis-testing method for detecting somatic mosaicism at short tandem repeats. It works from a single sample, with no matched control, and is part of the open-source TRTools suite.</p></div>
+<div class="method-btns"><a class="dark" href="./tools/#prancstr">Install &amp; docs</a><a href="./publications/#prancstr">Read the paper</a></div>
+</div>
+<ol class="pipe" aria-label="How prancSTR works">
+<li style="--c:#8B8BA8"><b>Genotype</b><span>Reads per allele at each repeat, from HipSTR</span></li>
+<li style="--c:#6B6BD8"><b>Model stutter</b><span>Germline alleles plus PCR stutter noise</span></li>
+<li style="--c:#3B3BD1"><b>Add a mosaic allele</b><span>One extra allele, in a fraction f of cells</span></li>
+<li style="--c:#C98A00"><b>Test</b><span>Likelihood-ratio test against the germline-only model</span></li>
+<li style="--c:#F0A202"><b>Report</b><span>Mosaic allele, fraction and p-value per repeat</span></li>
+</ol>
+<figure class="ov-fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="prancSTR in five steps: genotype reads per allele, model germline alleles and stutter, add a mosaic allele at fraction f, test with a likelihood-ratio test, and report the mosaic allele, fraction and p-value">
+<circle cx="43" cy="44" r="14" fill="none" stroke="currentColor" class="arrow" stroke-width="1.5"/>
+<text x="43" y="49" text-anchor="middle" class="ink serif" font-size="14">1</text>
+<text x="66" y="51" class="ink serif" font-size="21">Genotype</text>
+<text x="28" y="78" class="muted" font-size="12.5">Reads per allele at one repeat</text>
+<rect x="28" y="92" width="200" height="250" rx="12" class="panel"/>
+<path d="M234 217.0 h22 m-6 -6 l6 6 l-6 6" class="arrow" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="279" cy="44" r="14" fill="none" stroke="currentColor" class="arrow" stroke-width="1.5"/>
+<text x="279" y="49" text-anchor="middle" class="ink serif" font-size="14">2</text>
+<text x="302" y="51" class="ink serif" font-size="21">Model stutter</text>
+<text x="264" y="78" class="muted" font-size="12.5">Germline allele + PCR stutter</text>
+<rect x="264" y="92" width="200" height="250" rx="12" class="panel"/>
+<path d="M470 217.0 h22 m-6 -6 l6 6 l-6 6" class="arrow" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="515" cy="44" r="14" fill="none" stroke="currentColor" class="arrow" stroke-width="1.5"/>
+<text x="515" y="49" text-anchor="middle" class="ink serif" font-size="14">3</text>
+<text x="538" y="51" class="ink serif" font-size="21">Add a mosaic allele</text>
+<text x="500" y="78" class="muted" font-size="12.5">An extra allele in a fraction f of cells</text>
+<rect x="500" y="92" width="200" height="250" rx="12" class="panel"/>
+<path d="M706 217.0 h22 m-6 -6 l6 6 l-6 6" class="arrow" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="751" cy="44" r="14" fill="none" stroke="currentColor" class="arrow" stroke-width="1.5"/>
+<text x="751" y="49" text-anchor="middle" class="ink serif" font-size="14">4</text>
+<text x="774" y="51" class="ink serif" font-size="21">Test</text>
+<text x="736" y="78" class="muted" font-size="12.5">Does the mosaic model fit better?</text>
+<rect x="736" y="92" width="200" height="250" rx="12" class="panel"/>
+<path d="M942 217.0 h22 m-6 -6 l6 6 l-6 6" class="arrow" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="987" cy="44" r="14" fill="none" stroke="currentColor" class="arrow" stroke-width="1.5"/>
+<text x="987" y="49" text-anchor="middle" class="ink serif" font-size="14">5</text>
+<text x="1010" y="51" class="ink serif" font-size="21">Report</text>
+<text x="972" y="78" class="muted" font-size="12.5">One line per repeat</text>
+<rect x="972" y="92" width="200" height="250" rx="12" class="panel"/>
+<text x="44" y="129" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="202.5" y="118" width="9.5" height="14" rx="2" class="bar-g"/>
+<text x="44" y="151" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="202.5" y="140" width="9.5" height="14" rx="2" class="bar-g"/>
+<text x="44" y="173" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="202.5" y="162" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="214.0" y="162" width="9.5" height="14" rx="2" class="bar-h"/>
+<text x="44" y="195" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="202.5" y="184" width="9.5" height="14" rx="2" class="bar-g"/>
+<text x="44" y="217" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="206" width="9.5" height="14" rx="2" class="bar-g"/>
+<text x="44" y="239" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="202.5" y="228" width="9.5" height="14" rx="2" class="bar-g"/>
+<text x="44" y="261" class="muted mono" font-size="10">read</text>
+<rect x="76.0" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="87.5" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="99.0" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="110.5" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="122.0" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="133.5" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="145.0" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="156.5" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="168.0" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="179.5" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="191.0" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="202.5" y="250" width="9.5" height="14" rx="2" class="bar-g"/>
+<rect x="214.0" y="250" width="9.5" height="14" rx="2" class="bar-h"/>
+<text x="128.0" y="292" text-anchor="middle" class="ink" font-size="13">×11: 1   ×12: 4   ×13: 2</text>
+<text x="128.0" y="314" text-anchor="middle" class="muted" font-size="11.5">counted for every read at the locus</text>
+<rect x="291.2" y="253.2" width="25.6" height="18.8" rx="3" class="bar-g"/>
+<text x="304.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×11</text>
+<rect x="331.2" y="122.0" width="25.6" height="150.0" rx="3" class="bar-g"/>
+<text x="344.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×12</text>
+<rect x="371.2" y="264.5" width="25.6" height="7.5" rx="3" class="bar-g"/>
+<text x="384.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×13</text>
+<rect x="411.2" y="272.0" width="25.6" height="0.0" rx="3" class="bar-g"/>
+<text x="424.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×14</text>
+<line x1="280" x2="448" y1="272" y2="272" class="line" stroke-width="1"/>
+<text x="364.0" y="318" text-anchor="middle" class="muted" font-size="11.5">expected reads if no cells are mosaic</text>
+<rect x="527.2" y="253.2" width="25.6" height="18.8" rx="3" class="bar-g"/>
+<text x="540.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×11</text>
+<rect x="567.2" y="148.2" width="25.6" height="123.8" rx="3" class="bar-g"/>
+<text x="580.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×12</text>
+<rect x="607.2" y="230.8" width="25.6" height="41.2" rx="3" class="bar-h"/>
+<text x="620.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×13</text>
+<rect x="647.2" y="272.0" width="25.6" height="0.0" rx="3" class="bar-g"/>
+<text x="660.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×14</text>
+<line x1="516" x2="684" y1="272" y2="272" class="line" stroke-width="1"/>
+<text x="620.0" y="220.8" text-anchor="middle" class="ink serif" font-size="16" font-style="italic">f</text>
+<text x="600.0" y="318" text-anchor="middle" class="muted" font-size="11.5">fraction f estimated from the reads</text>
+<rect x="763.2" y="253.2" width="25.6" height="18.8" rx="3" class="bar-o"/>
+<text x="776.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×11</text>
+<rect x="803.2" y="152.0" width="25.6" height="120.0" rx="3" class="bar-o"/>
+<text x="816.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×12</text>
+<rect x="843.2" y="227.0" width="25.6" height="45.0" rx="3" class="bar-o"/>
+<text x="856.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×13</text>
+<rect x="883.2" y="272.0" width="25.6" height="0.0" rx="3" class="bar-o"/>
+<text x="896.0" y="290" text-anchor="middle" class="muted" font-size="11.5">×14</text>
+<line x1="752" x2="920" y1="272" y2="272" class="line" stroke-width="1"/>
+<polyline points="776.0,253.2 816.0,122.0 856.0,264.5 896.0,272.0" class="fit0" stroke-width="1.8"/>
+<polyline points="776.0,253.2 816.0,148.2 856.0,230.8 896.0,272.0" class="fit1" stroke-width="2.6"/>
+<text x="754" y="116" class="muted" font-size="11">- - germline only</text>
+<text x="854" y="116" font-size="11" fill="#F0A202">— mosaic</text>
+<text x="836.0" y="318" text-anchor="middle" class="ink" font-size="12.5">likelihood-ratio test</text>
+<text x="990" y="136" class="muted mono" font-size="12.5">repeat</text>
+<text x="1050" y="136" class="muted mono" font-size="12.5">allele</text>
+<text x="1100" y="136" class="muted mono" font-size="12.5">f</text>
+<text x="1138" y="136" class="muted mono" font-size="12.5">p</text>
+<line x1="986" x2="1158" y1="146" y2="146" class="line"/>
+<text x="990" y="170" class="ink mono" font-size="12.5">STR 1</text>
+<text x="1050" y="170" class="mono" font-size="12.5" fill="#F0A202">×13</text>
+<text x="1100" y="170" class="mono" font-size="12.5" fill="#F0A202">0.18</text>
+<text x="1138" y="170" class="ink mono" font-size="12.5">2e-6</text>
+<text x="990" y="204" class="ink mono" font-size="12.5">STR 2</text>
+<text x="1050" y="204" class="ink mono" font-size="12.5">–</text>
+<text x="1100" y="204" class="ink mono" font-size="12.5">–</text>
+<text x="1138" y="204" class="ink mono" font-size="12.5">0.41</text>
+<text x="990" y="238" class="ink mono" font-size="12.5">STR 3</text>
+<text x="1050" y="238" class="mono" font-size="12.5" fill="#F0A202">×10</text>
+<text x="1100" y="238" class="mono" font-size="12.5" fill="#F0A202">0.07</text>
+<text x="1138" y="238" class="ink mono" font-size="12.5">8e-4</text>
+<text x="1072.0" y="318" text-anchor="middle" class="muted" font-size="11.5">mosaic calls, ready for analysis</text>
+</svg>
+<figcaption>How prancSTR decides whether a repeat is mosaic. Values are illustrative.</figcaption>
+</figure>
+</section>
 <!-- <h2 class="section-title">news</h2>
 <ul class="news">
 <li><time>now</time><p>Extending prancSTR to single-cell data with Boston Children’s Hospital, to trace cell lineages in patients with rare genetic disorders.</p></li>
@@ -97,6 +315,12 @@
 </dl>
 </div>
 </main>
+<section class="contact" aria-label="Contact">
+<div class="wrap">
+<div><h2>Let’s talk science.</h2><p>Happy to hear from research labs, clinical teams and companies working on genomics and precision medicine.</p></div>
+<div class="e-btns"><a href="mailto:aasehgal@ucsd.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a href="https://www.linkedin.com/in/aarushi-sehgal-352965124/">LinkedIn</a><a href="./assets/Aarushi_Sehgal_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>CV</a></div>
+</div>
+</section>
 <footer class="site-footer">
 <div class="wrap">
 <p>© 2026 Aarushi Sehgal. Built with care in San Diego.</p>

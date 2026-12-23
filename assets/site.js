@@ -78,6 +78,19 @@
     });
   });
 
+  // ---- Keep the header height available to CSS (the phone header wraps onto two rows) ----
+  var header = document.querySelector('.site-nav');
+  function setNavH() { if (header) root.style.setProperty('--nav-h', header.offsetHeight + 'px'); }
+  setNavH(); window.addEventListener('resize', setNavH);
+
+  // ---- Organisation logos: a badge shows initials until its logo file exists ----
+  document.querySelectorAll('.org-logo[data-logo]').forEach(function (badge) {
+    var img = new Image();
+    img.alt = badge.textContent.trim();
+    img.onload = function () { badge.textContent = ''; badge.appendChild(img); badge.classList.add('has-img'); };
+    img.src = badge.getAttribute('data-logo');
+  });
+
   // ---- Back to top ----
   var top = document.querySelector('.to-top');
   if (top) {

@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check every page exists and is complete
         run: |
-          for f in index.html research/index.html publications/index.html tools/index.html cv/index.html 404.html; do
+          for f in index.html research/index.html publications/index.html tools/index.html experience/index.html cv/index.html 404.html; do
             test -f "$f" || { echo "::error::$f is missing"; exit 1; }
             grep -q "</html>" "$f" || { echo "::error::$f looks incomplete (no closing </html>)"; exit 1; }
           done

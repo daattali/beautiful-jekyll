@@ -1,36 +1,45 @@
 # Aarushi Sehgal — personal website
 
-A fast, multi-page static site in a calm editorial style (inspired by al-folio academic sites),
-with light and dark themes. No build step: edit the HTML, push, and GitHub Pages redeploys.
+A fast, multi-page static site in an editorial style, with light and dark themes and a scroll-driven
+walkthrough of the research. No build step: edit the HTML, push, and GitHub Pages redeploys.
 
 ```
-index.html                 about (home): bio, animated mosaic background, news, selected papers, off the clock
+index.html                 home: the research question, the scroll walkthrough, prancSTR overview,
+                           selected papers, off the clock, contact
 research/index.html        research rows, "try it" (mini game + repeat slider), clinical immersion
 publications/index.html    papers grouped by year, each with an "in brief" summary, filters, cite button
-tools/index.html           software as spec-sheet rows with copy-paste install commands
-cv/index.html              CV download, experience, education, skills, teaching, mentoring
+tools/index.html           software as spec-sheet rows with copy-paste install commands and the prancSTR overview
+experience/index.html      CV download, timeline with logos, education, skills, teaching, mentoring
+cv/index.html              forwards old /cv/ links to /experience/
 404.html                   "page not found"
 assets/
   Aarushi_Sehgal_CV.pdf    the CV people download (replace to update)
-  styles.css               all styling; light and dark colours at the very top
-  site.js                  theme toggle, copy buttons, filters, back-to-top
-  ambient.js               the home page's animated mosaic background
+  profile.webp             the round profile photo
+  styles.css               base styling; light and dark colours at the very top
+  editorial.css            the editorial look, walkthrough, overview figure, timeline and contact band
+  story.js                 the home page walkthrough (an illustrative simulation)
+  site.js                  theme toggle, copy buttons, filters, logos, back-to-top
   game.js / repeat.js      the research page's mini game and repeat slider
+  logos/                   optional organisation logos for the experience timeline (see below)
 .github/workflows/deploy.yml   checks pages and links, then publishes
 scripts/                   setup, preview, update and custom-domain helpers
 ```
 
-## Before you publish
+## Logos on the experience timeline
 
-1. **Off the clock.** Near the bottom of `index.html`, four entries are still `[in brackets]`.
-   Fill them in, or delete those `<div><dt>…</dt><dd>…</dd></div>` lines. The workflow warns while any remain.
-2. **Your CV file.** `assets/Aarushi_Sehgal_CV.pdf` is the resume you uploaded, including your phone
-   number and home address. Replace it (same filename) if you'd rather not publish those.
-3. **Facts to double-check:** the paper summaries on `publications/index.html`, and the prancSTR install
-   commands and GitHub links on `tools/index.html`.
-4. **Optional photo.** The round mosaic on the home page stands in for a photo. To use yours, put
-   `profile.jpg` in `assets/` and replace the `<div class="avatar" …>…</div>` block in `index.html` with
-   `<div class="avatar" style="padding:0"><img src="assets/profile.jpg" alt="Aarushi Sehgal"></div>`.
+Each entry shows a small badge with initials until you add that organisation's logo. Download the
+official logo from each organisation's brand or press page, save it as a square PNG in `assets/logos/`
+with the name below, and it appears automatically (no code changes):
+
+| File | Used for |
+|---|---|
+| `ucsd.png` | UC San Diego (Gymrek Lab, Medical Center, PhD, MS) |
+| `exact-sciences.png` | Exact Sciences |
+| `scripps.png` | Scripps Research Translational Institute |
+| `ubc.png` | University of British Columbia |
+| `nit-hamirpur.png` | NIT Hamirpur |
+
+Check each organisation's brand guidelines before using its logo.
 
 ## Publish
 
@@ -79,12 +88,12 @@ bash scripts/update.sh "Added new paper"   # publish; live in about a minute
 |---|---|
 | Add a paper | In `publications/index.html`, copy an `<li class="pub" …>` block into the right year section. Add `first` to the class for first-author work. `data-tags` drives the filters: `first`, `genomics`, `journal`, `talk`, `earlier` |
 | Link a paper directly | Replace its Google Scholar link (the **Find paper** button) with the DOI link |
-| Add a news item | Add an `<li><time>…</time><p>…</p></li>` at the top of the news list in `index.html` |
 | Add a tool | In `tools/index.html`, copy an `<article class="spec">` block, give it an `id`, and add a matching chip to the chooser at the top |
-| Replace the CV | Overwrite `assets/Aarushi_Sehgal_CV.pdf` and update the size/date line in `cv/index.html` |
+| Replace the CV | Overwrite `assets/Aarushi_Sehgal_CV.pdf` and update the size/date line in `experience/index.html` |
+| Edit the intro | The `e-hero` section near the top of `index.html`: the question (`<h1>`), two sentences, and the Now / Next lines |
+| Edit the walkthrough text | The `<div class="step">` blocks in `index.html`; each step's `data-mode` decides what the picture shows |
 | Colours | The variables at the top of `assets/styles.css` (one block for light, two identical blocks for dark) |
 | Menu or footer | Repeated at the top and bottom of each page; change the same lines in each |
-| Calmer background | In `assets/ambient.js`, lower `MAX_CLONES`, or delete the `<div class="ambient">` line in `index.html` to remove it |
 
 ## Optional: your own domain
 
