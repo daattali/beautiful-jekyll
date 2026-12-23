@@ -65,12 +65,10 @@ jobs:
           tar -cf - --exclude=./.git --exclude=./.github --exclude=./scripts --exclude=./README.md --exclude=./_site . | tar -xf - -C _site
           touch _site/.nojekyll
           find _site -type f | sort
+      # To retry a failed deploy, start a fresh run (Actions > Deploy website > Run workflow);
+      # "Re-run" reuses this run and finds two uploads with the same name.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-          # a new name for each attempt, so "Re-run all jobs" doesn't collide with the first attempt's upload
-          name: github-pages-${{ github.run_attempt }}
       - id: deployment
         uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages-${{ github.run_attempt }}

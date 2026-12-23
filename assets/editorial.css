@@ -1,20 +1,20 @@
 /* ==========================================================
    Editorial layer — loaded after styles.css on every page.
-   Serif headings, paper background, scroll-driven research story,
+   Serif headings, porcelain background, scroll-driven research story,
    the prancSTR overview and the experience timeline.
    ========================================================== */
 :root {
   --display: 'Fraunces', Georgia, serif;
-  --paper: #FBFAF7;
-  --rule: #E6E2DA;
+  --paper: #F4F5FA;          /* cool porcelain with a hint of indigo */
+  --rule: #DFE1EC;
   --frame: #14121A;
   --frame-2: #1E1B2E;
   --frame-text: rgba(255, 255, 255, .82);
   --accent: #3B3BD1;
 }
-/* paper background in light mode only (system setting or the toggle) */
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: var(--paper); --nav-bg: rgba(251, 250, 247, .92); --divider: var(--rule); } }
-:root[data-theme="light"] { --bg: var(--paper); --nav-bg: rgba(251, 250, 247, .92); --divider: var(--rule); }
+/* porcelain background in light mode only (system setting or the toggle); panels a shade deeper so they still show */
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: var(--paper); --nav-bg: rgba(244, 245, 250, .92); --divider: var(--rule); --bg-soft: #EAEBF5; --brief-bg: #EAEAFA; } }
+:root[data-theme="light"] { --bg: var(--paper); --nav-bg: rgba(244, 245, 250, .92); --divider: var(--rule); --bg-soft: #EAEBF5; --brief-bg: #EAEAFA; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --rule: #2B2C3A; --accent: #A3A3FF; } }
 :root[data-theme="dark"] { --rule: #2B2C3A; --accent: #A3A3FF; }
 
@@ -185,11 +185,3 @@ h1, h2, h3, .brand, .page-title, .section-title, .pub-title, .spec-title, .row h
   .xp .org-logo { width: 42px; height: 42px; border-radius: 10px; font-size: .66rem; }
 }
 
-/* ---------- Contact band ---------- */
-.contact { margin-top: 4.5rem; padding: 3.5rem 0; background: var(--frame); color: #fff; }
-.contact .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; }
-.contact h2 { font-size: clamp(2rem, 4vw, 2.8rem); color: #fff; margin-bottom: .4rem; }
-.contact p { color: rgba(255, 255, 255, .72); max-width: 30rem; }
-.contact .e-btns a { border-color: rgba(255, 255, 255, .35); color: #fff; }
-.contact .e-btns a:hover { background: #fff; color: var(--frame); }
-.contact + .site-footer { margin-top: 0; }

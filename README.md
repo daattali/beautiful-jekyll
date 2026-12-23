@@ -104,6 +104,6 @@ Then add the DNS records it prints at your registrar, and switch on HTTPS once t
 
 ## Troubleshooting
 
-- **First Actions run failed:** usually because Pages wasn't switched to GitHub Actions yet. Set *Settings › Pages › Source* to **GitHub Actions**, then click **Run workflow** under *Actions › Deploy website*.
+- **A deploy failed:** start a fresh run under *Actions › Deploy website › Run workflow* rather than clicking **Re-run** (a re-run finds the first attempt's upload too). If the very first run failed, also check that *Settings › Pages › Source* is **GitHub Actions**.
 - **"Broken link" in Actions:** the error names the page and the link to fix.
 - **Changes not showing:** wait a minute, then hard-refresh (Ctrl+Shift+R, or Cmd+Shift+R on a Mac).
