@@ -55,7 +55,7 @@
 <div class="wrap">
 <p class="label">The short version</p>
 <h2 class="story-h">One genome, many cells</h2>
-<p class="story-lede">Scroll to watch a tissue grow from a single cell and age to 80, then see how prancSTR finds the mutations that only some of its cells carry.</p>
+<p class="story-lede">Scroll to watch a tissue grow from a single cell and age to 80, see how prancSTR finds the mutations only some of its cells carry, and why the reference genome matters.</p>
 </div>
 <div class="wrap story-grid">
 <div class="story-text">
@@ -71,12 +71,17 @@
 <div class="chead"><span class="bignum" aria-hidden="true">02</span><p class="cnum">02 · Single cells · in progress</p><h3>Rebuilding a tissue’s family tree</h3><p class="cintro">With Boston Children’s Hospital, I’m extending prancSTR to single-cell data from patients with rare genetic disorders.</p><div class="cchips"><span>Single-cell genomics</span><span>Lineage tracing</span><span>Machine learning</span></div></div>
 <div class="step" data-mode="tree"><div><p class="kick">Lineage</p><p>Read one cell at a time and the same repeat changes become barcodes. Cells that share a change share an ancestor, so the pattern across many repeats rebuilds how the tissue grew, and where it went wrong.</p></div></div>
 </article>
+<article class="chap" data-k="ref">
+<div class="chead"><span class="bignum" aria-hidden="true">03</span><p class="cnum">03 · Reference genomes · manuscript in preparation</p><h3>Which genome should we read repeats against?</h3><p class="cintro">Almost every repeat-genotyping method maps reads to GRCh38. Using five genomes from the H3Africa Baylor dataset and a Genome in a Bottle trio, I compare GRCh38, the complete T2T-CHM13 assembly and the HPRC pangenome for genotyping repeats with HipSTR.</p><div class="cchips"><span>T2T-CHM13</span><span>HPRC pangenome</span><span>HipSTR</span><span>H3Africa</span></div></div>
+<div class="step" data-mode="refs"><div><p class="kick">More of the genome</p><p>Most repeats are found with every reference. <b class="c-gain">T2T</b> and the <b class="c-pan">pangenome</b> add loci, but the extra ones cluster in the hardest places: the short arms of acrocentric chromosomes and heterochromatin on chromosomes XX.</p></div></div>
+<div class="step" data-mode="quality"><div><p class="kick">Not all calls are equal</p><p>Genotypes agree XX–XX% between GRCh38 and T2T, and over XX% between GRCh38 and the pangenome. The extra calls are less reliable: Mendelian consistency is XX% for T2T-only loci and just XX% for variable pangenome-only loci, a clear target for better methods.</p></div></div>
+</article>
 </div>
 <div class="story-vis">
 <div class="story-frame"><canvas aria-hidden="true"></canvas><div class="story-age" aria-hidden="true"></div><div class="story-hud" aria-hidden="true"></div>
-<div class="story-legend" aria-hidden="true"><span><i></i>Inherited length</span><span><i class="h"></i>Gained a unit</span><span><i class="a"></i>Lost a unit</span></div></div>
-<div class="story-tabs" role="group" aria-label="Jump to"><button type="button" data-k="bulk" aria-pressed="true">prancSTR</button><button type="button" data-k="sc" aria-pressed="false">Single cells</button></div>
-<p class="story-note">Scroll to move through each step. An illustrative simulation, not real data.</p>
+<div class="story-legend" aria-hidden="true"><span><i></i>Inherited length</span><span><i class="warm"></i>Gained a unit</span><span><i class="cool"></i>Lost a unit</span></div></div>
+<div class="story-tabs" role="group" aria-label="Jump to"><button type="button" data-k="bulk" aria-pressed="true">prancSTR</button><button type="button" data-k="sc" aria-pressed="false">Single cells</button><button type="button" data-k="ref" aria-pressed="false">Reference genomes</button></div>
+<p class="story-note">Scroll to move through each step. Chapters 1 and 2 are an illustrative simulation; chapter 3 uses mock values until the manuscript is published.</p>
 </div>
 </div>
 </section>

@@ -83,10 +83,10 @@
   function setNavH() { if (header) root.style.setProperty('--nav-h', header.offsetHeight + 'px'); }
   setNavH(); window.addEventListener('resize', setNavH);
 
-  // ---- Organisation logos: a badge shows initials until its logo file exists ----
+  // ---- Organisation logos: a badge shows an icon until its logo file exists ----
   document.querySelectorAll('.org-logo[data-logo]').forEach(function (badge) {
     var img = new Image();
-    img.alt = badge.textContent.trim();
+    img.alt = '';                                  // the organisation is named right beside it
     img.onload = function () { badge.textContent = ''; badge.appendChild(img); badge.classList.add('has-img'); };
     img.src = badge.getAttribute('data-logo');
   });

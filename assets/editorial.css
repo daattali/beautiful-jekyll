@@ -84,6 +84,9 @@ h1, h2, h3, .brand, .page-title, .section-title, .pub-title, .spec-title, .row h
 .step b { color: var(--text); }
 .c-gain { color: #A86A00; font-weight: 700; }
 .c-loss { color: var(--mosaic-a); font-weight: 700; }
+.c-pan { color: #D6337A; font-weight: 700; }
+:root[data-theme="dark"] .c-pan { color: #FF6FA8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .c-pan { color: #FF6FA8; } }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .c-gain { color: var(--mosaic-h); } }
 :root[data-theme="dark"] .c-gain { color: var(--mosaic-h); }
 
@@ -101,6 +104,8 @@ h1, h2, h3, .brand, .page-title, .section-title, .pub-title, .spec-title, .row h
 .story-legend i { width: 12px; height: 12px; border-radius: 3px; background: #4A4766; }
 .story-legend i.h { background: #F5B52E; }
 .story-legend i.a { background: #7C7CFF; }
+.story-legend i.warm { background: linear-gradient(90deg, #F5B52E, #FF8A5B, #FF6FA8); width: 22px; }
+.story-legend i.cool { background: linear-gradient(90deg, #7C7CFF, #4FC3F7, #2EC4B6); width: 22px; }
 .story-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
 .story-tabs button { min-height: 38px; padding: 0 .95rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--bg); color: var(--text); font: inherit; font-size: .84rem; font-weight: 600; cursor: pointer; }
 .story-tabs button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
@@ -161,6 +166,8 @@ h1, h2, h3, .brand, .page-title, .section-title, .pub-title, .spec-title, .row h
 .xp li { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 1.25rem; padding: 0 0 2rem; }
 .xp li:last-child { padding-bottom: 0; }
 .org-logo { position: relative; z-index: 1; width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center; overflow: hidden; background: var(--lb, var(--brief-bg)); color: var(--lf, var(--theme)); border: 1px solid var(--rule); font-weight: 800; font-size: .74rem; letter-spacing: .02em; line-height: 1; text-align: center; }
+.org-logo svg { width: 26px; height: 26px; }
+.edu .org-logo svg { width: 22px; height: 22px; }
 .org-logo img { width: 100%; height: 100%; object-fit: contain; background: #fff; padding: 4px; }
 .xp .xp-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .1rem 1rem; }
 .xp h3 { font-size: 1.15rem; line-height: 1.35; }
